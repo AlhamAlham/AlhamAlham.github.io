@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- CUSTOMIZE: Update your name, description, and Open Graph metadata -->
+  <title>Alex Mercer — Software Engineer &amp; Portfolio</title>
+  <meta name="description" content="Software engineering portfolio showcasing backend systems, full-stack web applications, and developer tools." />
+  <meta property="og:title" content="Alex Mercer — Software Engineer" />
+  <meta property="og:description" content="Selected software engineering projects, technical architecture notes, and experience." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Editorial Typography: Newsreader (Display Serif) + Plus Jakarta Sans (Body) + JetBrains Mono (Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <!-- CUSTOMIZE: Your Name -->
+        <span class="brand-name">Alex Mercer</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#capabilities">Stack</a>
+        <a href="#experience">Experience</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <!-- CUSTOMIZE: Availability status -->
+          Open to 2027 Roles
+        </span>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#projects">Projects</a>
+        <a href="#capabilities">Stack</a>
+        <a href="#experience">Experience</a>
+        <a href="#notes">Notes</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Software Engineer · Systems &amp; Full-Stack</p>
+          <h1 class="hero-title">
+            Building <em>reliable software</em>, thoughtful interfaces, and fast developer tools.
+          </h1>
+          <p class="hero-lead">
+            <!-- CUSTOMIZE: Short bio -->
+            I'm Alex Mercer, a computer science student and software engineer focused on distributed backends,
+            type-safe web applications, and clean engineering architecture. Currently completing my capstone project
+            and exploring developer infrastructure.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">
+              Explore Selected Work
+              <span aria-hidden="true">↓</span>
+            </a>
+            <!-- CUSTOMIZE: Link to your GitHub profile -->
+            <a class="btn btn-secondary" href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">
+              GitHub Profile ↗
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial Spec Card -->
+        <aside class="spec-card" aria-label="Profile overview">
+          <div class="spec-header">
+            <span class="mono-label">DOSSIER // 2026</span>
+            <span class="mono-label">v1.0</span>
+          </div>
+          <dl class="spec-list">
+            <div class="spec-row">
+              <dt>Focus</dt>
+              <dd>Backend APIs, Web Apps, CLI Tools</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Core Stack</dt>
+              <dd>TypeScript, Python, Go, PostgreSQL</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Location</dt>
+              <!-- CUSTOMIZE: Location -->
+              <dd>Boston, MA (Remote-friendly)</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Education</dt>
+              <!-- CUSTOMIZE: Degree / University -->
+              <dd>B.S. Computer Science, Class of 2027</dd>
+            </div>
+            <div class="spec-row">
+              <dt>Currently</dt>
+              <dd>Building an edge telemetry &amp; log indexer</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 01 / Selected Projects -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">01 / Selected Work</span>
+            <h2 class="section-title">Featured Projects</h2>
+          </div>
+          <p class="section-subtitle">
+            Each project includes architecture notes, technical trade-offs, and source repositories.
+          </p>
+        </div>
+
+        <!-- Interactive Category Filters -->
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">
+            All Work
+          </button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="systems">
+            Systems &amp; Backend
+          </button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="fullstack">
+            Full-Stack
+          </button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="tooling">
+            Developer Tools
+          </button>
+        </div>
+
+        <!-- Project Grid (populated by js/projects.js + js/main.js) -->
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- 02 / Technical Stack -->
+    <section class="section section-tinted" id="capabilities">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">02 / Capabilities</span>
+            <h2 class="section-title">Technical Index</h2>
+          </div>
+          <p class="section-subtitle">
+            Tools and technologies I use regularly in production and coursework.
+          </p>
+        </div>
+
+        <div class="stack-table">
+          <div class="stack-row">
+            <div class="stack-category">Languages</div>
+            <div class="stack-items">
+              <span>TypeScript</span>
+              <span>Python</span>
+              <span>Go</span>
+              <span>SQL (PostgreSQL)</span>
+              <span>HTML5 / CSS3</span>
+              <span>Bash</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-category">Backend &amp; Data</div>
+            <div class="stack-items">
+              <span>Node.js</span>
+              <span>FastAPI</span>
+              <span>PostgreSQL</span>
+              <span>Redis</span>
+              <span>REST &amp; gRPC</span>
+              <span>WebSockets</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-category">Frontend &amp; UI</div>
+            <div class="stack-items">
+              <span>React</span>
+              <span>Next.js</span>
+              <span>Vanilla JS</span>
+              <span>Tailwind CSS</span>
+              <span>Accessibility (WCAG)</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <div class="stack-category">Infrastructure &amp; Testing</div>
+            <div class="stack-items">
+              <span>Docker</span>
+              <span>GitHub Actions</span>
+              <span>Linux</span>
+              <span>Git</span>
+              <span>Pytest / Vitest</span>
+              <span>Playwright</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Experience & Education -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">03 / Background</span>
+            <h2 class="section-title">Experience &amp; Education</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <!-- CUSTOMIZE: Replace with your internships, research, club leadership, or coursework -->
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">May 2026 — Aug 2026</span>
+              <span class="timeline-location">San Francisco, CA</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Software Engineering Intern · Northstar Cloud</h3>
+              <p>
+                Built an internal event-replay service in Go and PostgreSQL that reduced webhook debugging
+                time for customer engineers by 60%. Added automated integration tests in GitHub Actions.
+              </p>
+              <ul class="tag-list">
+                <li>Go</li>
+                <li>PostgreSQL</li>
+                <li>Docker</li>
+                <li>GitHub Actions</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">Sep 2025 — May 2026</span>
+              <span class="timeline-location">Boston, MA</span>
+            </div>
+            <div class="timeline-body">
+              <h3>Undergraduate Teaching Assistant · Systems Programming</h3>
+              <p>
+                Led weekly lab sections for 45 students covering memory management, POSIX threads, sockets,
+                and debugging workflows. Reviewed 120+ C and Python submissions with detailed feedback.
+              </p>
+              <ul class="tag-list">
+                <li>C</li>
+                <li>Linux</li>
+                <li>Concurrency</li>
+                <li>Mentorship</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-meta">
+              <span class="timeline-date">2023 — 2027</span>
+              <span class="timeline-location">Boston, MA</span>
+            </div>
+            <div class="timeline-body">
+              <h3>B.S. in Computer Science · State University</h3>
+              <p>
+                Relevant coursework: Distributed Systems, Database Internals, Operating Systems,
+                Algorithms &amp; Data Structures, Human-Computer Interaction.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Engineering Notes -->
+    <section class="section section-tinted" id="notes">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-index">04 / Writing</span>
+            <h2 class="section-title">Engineering Notes</h2>
+          </div>
+          <p class="section-subtitle">
+            Short write-ups on architecture decisions, debugging postmortems, and lessons learned.
+          </p>
+        </div>
+
+        <div class="notes-grid">
+          <article class="note-card">
+            <span class="mono-label">NOTE 01 · SYSTEMS</span>
+            <h3>Why Idempotency Keys Saved Our Webhook Pipeline</h3>
+            <p>
+              A practical look at handling at-least-once delivery, deduplication windows, and atomic
+              state transitions in PostgreSQL without distributed locks.
+            </p>
+            <span class="note-meta">5 min read · Architecture</span>
+          </article>
+
+          <article class="note-card">
+            <span class="mono-label">NOTE 02 · WEB PERFORMANCE</span>
+            <h3>Zero-Build Static Sites Still Win for Documentation</h3>
+            <p>
+              Comparing bundle overhead, Core Web Vitals, and long-term maintainability when shipping
+              vanilla HTML, CSS, and progressive JS on GitHub Pages.
+            </p>
+            <span class="note-meta">4 min read · Frontend</span>
+          </article>
+
+          <article class="note-card">
+            <span class="mono-label">NOTE 03 · TOOLING</span>
+            <h3>Designing CLI Output for Both Humans and Pipes</h3>
+            <p>
+              Using TTY detection, structured JSON flags, and exit codes so command-line tools remain
+              ergonomic interactively and composable in CI scripts.
+            </p>
+            <span class="note-meta">6 min read · Developer Tools</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <span class="section-index">05 / Contact</span>
+          <h2 class="contact-title">Let's build something together.</h2>
+          <p class="contact-lead">
+            I'm open to software engineering internships, new-grad roles, and interesting open-source
+            collaborations. Feel free to reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <!-- CUSTOMIZE: Update your email address -->
+          <div class="email-box">
+            <span class="email-text" id="email-address">alex.mercer@example.com</span>
+            <button class="btn btn-primary btn-sm" type="button" id="copy-email-btn">
+              Copy Email
+            </button>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+            <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            <a href="mailto:alex.mercer@example.com">Send Email ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Alex Mercer. Hosted on GitHub Pages.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label" id="modal-category"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button class="modal-close" type="button" id="modal-close-btn" aria-label="Close project details">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Copy confirmation toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    Email copied to clipboard
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
