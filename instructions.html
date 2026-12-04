@@ -4,13 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Instructions Assignment — Mohammad Khan</title>
-  <meta name="description" content="Step-by-step guide to safely updating and recovering a motherboard BIOS using a USB drive, by Mohammad Khan." />
+  <meta name="description" content="Instructions assignment: Safely updating and recovering a motherboard BIOS using a USB drive." />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -18,428 +13,323 @@
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Mohammad Khan Home">
-        <span class="brand-mark" aria-hidden="true">MK</span>
-        <span class="brand-name">Mohammad Khan</span>
-      </a>
+      <a class="brand" href="index.html">Mohammad Khan</a>
 
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="index.html">About</a>
+        <a href="index.html">Home</a>
         <a class="is-active" href="instructions.html">Instructions</a>
         <a href="resume.html">Resume</a>
         <a href="proposal.html">Proposal</a>
-        <a href="projects.html">Projects</a>
       </nav>
 
-      <div class="header-actions">
-        <span class="status-pill">
-          <span class="status-dot" aria-hidden="true"></span>
-          UCF · CS &amp; Physics
-        </span>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="mobile-nav"
-          aria-label="Toggle navigation menu"
-        >
-          <span></span>
-          <span></span>
-        </button>
-      </div>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
     </div>
 
     <div class="mobile-nav" id="mobile-nav" hidden>
       <div class="container mobile-nav-inner">
-        <a href="index.html">About</a>
+        <a href="index.html">Home</a>
         <a href="instructions.html">Instructions</a>
         <a href="resume.html">Resume</a>
         <a href="proposal.html">Proposal</a>
-        <a href="projects.html">Projects</a>
       </div>
     </div>
   </header>
 
-  <main id="main-content">
-    <section class="page-hero">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <span>Instructions Assignment</span>
-        </nav>
-        <h1 class="page-title">Step-by-Step Guide: Safely Updating and Recovering Your Motherboard BIOS Using a USB Drive</h1>
-        <div class="assignment-intro-box">
-          <p>
-            <strong>About This Assignment:</strong> For the ENC 3241 Instructions Assignment, I
-            authored a technical procedure that walks PC users through preparing, flashing, and
-            recovering motherboard BIOS firmware with a USB flash drive. Because firmware errors can
-            render hardware unbootable, the guide pairs an explicit audience analysis with direct
-            imperative steps, annotated hardware visuals, and high-visibility safety callouts.
-          </p>
-        </div>
+  <main id="main-content" class="container">
+    <section class="page-intro">
+      <h1>Instructions Assignment</h1>
+      <div class="intro-box">
+        <p>
+          For the ENC 3241 Instructions Assignment, I wrote a step-by-step technical guide explaining
+          how to safely update or recover a motherboard BIOS using a USB drive. The document begins
+          with an audience analysis addressing both proactive PC builders and stressed users
+          performing emergency recovery, and pairs sequential instructions with bold safety warnings.
+        </p>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container doc-layout">
-        <aside class="doc-toc" aria-label="Document sections">
-          <p class="doc-toc-title">Contents</p>
-          <ul>
-            <li><a href="#audience-analysis">Audience Analysis</a></li>
-            <li><a href="#introduction">1. Introduction</a></li>
-            <li><a href="#tools">2. Tools &amp; Materials</a></li>
-            <li><a href="#instructions">3. Step-by-Step Guide</a></li>
-            <li><a href="#glossary">4. Glossary of Tools</a></li>
-            <li><a href="#conclusion">5. Conclusion &amp; Appendix</a></li>
-          </ul>
-        </aside>
+    <div class="doc-actions">
+      <button class="btn" type="button" onclick="window.print()">Print / Save PDF</button>
+    </div>
 
-        <article class="doc-paper">
-          <div class="doc-header-meta">
-            <span>BY: MOHAMMAD KHAN</span>
-            <span>ENC 3241 · REVISED INSTRUCTIONS</span>
-          </div>
-
-          <section id="audience-analysis">
-            <h2>Audience Analysis</h2>
-            <p>
-              The target audience spans a wide group of PC users (ages 16–55), ranging from everyday
-              gamers and custom PC builders to professional 3D animators, simulation engineers, and
-              local AI developers or researchers who train and run machine learning models on custom
-              desktop rigs. Users who undertake a BIOS update usually fall into two contexts:
-              proactive upgraders (such as an AI developer updating microcode and AGESA versions to
-              stabilize heavy workloads or support upgraded hardware) and reactive rescuers (users
-              whose systems are unbootable due to a failed flash or hardware mismatch).
-            </p>
-            <p>
-              Readers are expected to possess baseline computer literacy, such as managing files in
-              Windows Explorer, identifying basic hardware components, and understanding common file
-              formats. However, they are not assumed to know specific motherboard file-renaming
-              utilities, FAT32 partition formatting nuances, or safe standby power states.
-            </p>
-            <p>
-              The psychological state and environment of the user vary drastically based on their
-              goal. Proactive professionals, 3D artists, and AI engineers typically work at an
-              organized desk, feeling calm and methodical as they prepare their workstation for
-              stability or new hardware compatibility. Conversely, users performing emergency
-              recovery are under high stress and often read instructions on a secondary phone or
-              laptop while distracted by status LEDs on their rig.
-            </p>
-            <p>
-              To accommodate both the professional and the troubleshooter, the document design
-              emphasizes scannability and clear visual hierarchy. Crucial warnings—such as avoiding
-              power loss or using the exact designated BIOS port—are isolated in bold callout boxes.
-              All instruction steps use direct imperative phrasing (e.g., Download, Extract, Rename,
-              Connect) paired with annotated visuals to guide readers smoothly between software steps
-              and physical hardware manipulation.
-            </p>
-          </section>
-
-          <section id="introduction">
-            <h2>1. Introduction</h2>
-            <p>
-              The Basic Input/Output System (BIOS) or Unified Extensible Firmware Interface (UEFI) is
-              the foundational firmware that initializes your computer's hardware during the boot
-              process before handing control over to the operating system. Keeping your motherboard
-              BIOS updated is crucial for unlocking peak performance, enabling Resizable BAR (ReBAR)
-              for GPU efficiency, stabilizing heavy multi-threaded 3D rendering workloads, and
-              rescuing unbootable systems after hardware failures. This guide provides the sequential
-              instructions needed to execute a safe BIOS update.
-            </p>
-          </section>
-
-          <section id="tools">
-            <h2>2. Tools and Materials Required</h2>
-            <ul>
-              <li>
-                <strong>Secondary Computer / Internet Access:</strong> A functional computer with an
-                active internet browser to download necessary files.
-              </li>
-              <li>
-                <strong>USB Flash Drive:</strong> A standard USB 2.0 or 3.0 flash drive (preferably
-                16GB or smaller, formatted to FAT32).
-              </li>
-              <li>
-                <strong>Motherboard Manual / Exact Model Number:</strong> Located on your motherboard
-                box or system receipt to ensure exact firmware compatibility.
-              </li>
-              <li>
-                <strong>Power Supply Unit (PSU):</strong> Stable, continuous AC power connected to the
-                motherboard throughout the entire procedure.
-              </li>
-            </ul>
-          </section>
-
-          <section id="instructions">
-            <h2>3. Step-by-Step Instructions</h2>
-
-            <h3>Phase 1: Downloading and Preparing the BIOS Firmware</h3>
-            <ol>
-              <li>
-                Identify your exact motherboard manufacturer and model name by checking your system
-                specifications or packaging. (You can also find the model name printed directly on
-                the motherboard near the CPU socket.)
-              </li>
-              <li>
-                Navigate to the official manufacturer support website using a web browser on your
-                secondary device.
-              </li>
-              <li>
-                Search for your specific motherboard model, navigate to the <strong>Support</strong>
-                or <strong>Downloads</strong> tab, and select <strong>BIOS/Firmware</strong>.
-              </li>
-              <li>
-                Download the latest <em>stable</em> BIOS version (avoid "Beta" versions unless
-                explicitly required for specific hardware compatibility).
-              </li>
-              <li>
-                Extract the downloaded <code>.zip</code> archive using File Explorer or 7-Zip to
-                reveal the BIOS file (it typically uses a board-specific extension such as
-                <code>.CAP</code>, <code>.Fxx</code>, or <code>.ROM</code>).
-              </li>
-            </ol>
-
-            <h3>Phase 2: Formatting the USB Drive and Renaming the File</h3>
-            <ol start="6">
-              <li>Insert your USB flash drive into your working computer.</li>
-              <li>
-                Open Windows File Explorer, right-click the USB drive, and select
-                <strong>Format</strong>. Choose <strong>FAT32</strong> as the file system and click
-                <strong>Start</strong>.
-              </li>
-              <li>
-                Run the manufacturer's renaming utility script (e.g., <code>BIOSRenamer.exe</code>)
-                included in the extracted folder, OR manually rename the BIOS file to the exact
-                standardized naming convention specified on the manufacturer's download page.
-              </li>
-            </ol>
-
-            <figure class="doc-figure">
-              <svg viewBox="0 0 720 300" role="img" aria-label="Annotated diagram of Windows File Explorer showing the renamed BIOS CAP file RSB550FG inside USB-A">
-                <rect x="2" y="2" width="716" height="296" rx="8" fill="#18181b" stroke="#3f3f46" stroke-width="2" />
-                <rect x="2" y="2" width="716" height="40" rx="8" fill="#27272a" />
-                <circle cx="24" cy="22" r="5" fill="#71717a" />
-                <circle cx="42" cy="22" r="5" fill="#71717a" />
-                <circle cx="60" cy="22" r="5" fill="#71717a" />
-                <rect x="92" y="10" width="380" height="24" rx="4" fill="#18181b" stroke="#52525b" />
-                <text x="106" y="26" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12">This PC  &gt;  USB-A (FAT32 Root)</text>
-                <!-- Left sidebar -->
-                <rect x="16" y="54" width="140" height="230" rx="4" fill="#202024" />
-                <text x="28" y="82" fill="#a1a1aa" font-family="sans-serif" font-size="12">Desktop</text>
-                <text x="28" y="106" fill="#a1a1aa" font-family="sans-serif" font-size="12">Documents</text>
-                <rect x="20" y="120" width="132" height="26" rx="4" fill="#27272a" />
-                <text x="28" y="137" fill="#faf9f6" font-family="sans-serif" font-size="12" font-weight="bold">USB-A</text>
-                <!-- File Icon -->
-                <rect x="184" y="74" width="72" height="72" rx="6" fill="#27272a" stroke="#3f3f46" />
-                <rect x="202" y="88" width="36" height="44" rx="3" fill="#e4e4e7" />
-                <rect x="180" y="154" width="80" height="22" rx="3" fill="#3f3f46" />
-                <text x="190" y="169" fill="#faf9f6" font-family="JetBrains Mono, monospace" font-size="11">RSB550FG</text>
-                <!-- Details Panel with Red Highlight -->
-                <rect x="490" y="54" width="210" height="230" rx="4" fill="#202024" />
-                <rect x="556" y="72" width="78" height="62" rx="4" fill="#27272a" />
-                <rect x="577" y="83" width="36" height="40" rx="3" fill="#e4e4e7" />
-                <rect x="546" y="144" width="98" height="26" rx="4" fill="#18181b" stroke="#ef4444" stroke-width="2.5" />
-                <text x="560" y="161" fill="#faf9f6" font-family="JetBrains Mono, monospace" font-size="12" font-weight="bold">RSB550FG</text>
-                <text x="510" y="198" fill="#a1a1aa" font-family="sans-serif" font-size="11">Type: CAP File</text>
-                <text x="510" y="218" fill="#a1a1aa" font-family="sans-serif" font-size="11">Size: 16.0 MB</text>
-                <text x="510" y="238" fill="#a1a1aa" font-family="sans-serif" font-size="11">Location: USB-A:\</text>
-              </svg>
-              <figcaption>
-                <strong>Image 1:</strong> Diagram of Windows File Explorer showing the extracted and
-                renamed BIOS file (<code>RSB550FG</code>) highlighted in red inside the root of the
-                <code>USB-A</code> drive.
-              </figcaption>
-            </figure>
-
-            <div class="callout-danger" role="alert">
-              <span class="callout-danger-title">Critical Warning: File Naming &amp; Formatting</span>
-              <p>
-                If the USB drive is not formatted strictly to FAT32, or if the BIOS file is
-                incorrectly renamed, the motherboard will fail to read the firmware during recovery,
-                resulting in an unresponsive system.
-              </p>
-            </div>
-
-            <ol start="9">
-              <li>
-                Copy the properly renamed BIOS file directly into the root directory of the USB drive
-                (do not place it inside any sub-folders).
-              </li>
-              <li>Safely eject the USB flash drive from your computer.</li>
-            </ol>
-
-            <h3>Phase 3: Hardware Connection and Port Identification</h3>
-            <ol start="11">
-              <li>
-                Shut down your computer completely and disconnect all peripheral devices, keeping only
-                the power supply connected.
-              </li>
-              <li>
-                Locate the specialized BIOS Flashback USB port on the rear I/O panel of your
-                motherboard (typically outlined in white, labeled <strong>BIOS</strong>, or
-                designated with a specific USB port number in your motherboard's manual).
-              </li>
-            </ol>
-
-            <figure class="doc-figure">
-              <svg viewBox="0 0 720 260" role="img" aria-label="Annotated diagram of a motherboard rear I/O panel highlighting the designated BIOS USB port and physical Flash Button">
-                <rect x="2" y="2" width="716" height="256" rx="8" fill="#f3f1ec" stroke="#d4d4d8" />
-                <!-- Motherboard I/O Shield Vertical Strip -->
-                <rect x="280" y="18" width="160" height="224" rx="6" fill="#27272a" stroke="#52525b" stroke-width="2" />
-                <text x="398" y="135" fill="#71717a" font-family="sans-serif" font-size="13" font-weight="bold" transform="rotate(90 398 135)">GAMING I/O</text>
-                <!-- Upper USB / HDMI -->
-                <rect x="304" y="34" width="46" height="26" rx="2" fill="#3f3f46" stroke="#71717a" />
-                <!-- Designated BIOS USB Port -->
-                <rect x="300" y="76" width="54" height="34" rx="3" fill="#18181b" stroke="#22c55e" stroke-width="3" />
-                <rect x="308" y="84" width="38" height="16" fill="#e4e4e7" />
-                <text x="309" y="72" fill="#4ade80" font-family="JetBrains Mono, monospace" font-size="9">BIOS USB</text>
-                <!-- USB-C / Standard Ports -->
-                <rect x="304" y="124" width="46" height="24" rx="2" fill="#2563eb" />
-                <!-- Physical Flash Button -->
-                <rect x="300" y="166" width="54" height="32" rx="4" fill="#18181b" stroke="#22c55e" stroke-width="3" />
-                <circle cx="327" cy="182" r="7" fill="#ef4444" />
-                <text x="304" y="210" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="9">Q-FLASH / BIOS</text>
-                <!-- Callout Arrows & Labels -->
-                <text x="120" y="98" fill="#18181b" font-family="sans-serif" font-size="15" font-weight="bold">BIOS Port</text>
-                <line x1="205" y1="93" x2="292" y2="93" stroke="#16a34a" stroke-width="4" />
-                <polygon points="292,85 304,93 292,101" fill="#16a34a" />
-                <text x="108" y="187" fill="#18181b" font-family="sans-serif" font-size="15" font-weight="bold">Flash Button</text>
-                <line x1="212" y1="182" x2="292" y2="182" stroke="#16a34a" stroke-width="4" />
-                <polygon points="292,174 304,182 292,190" fill="#16a34a" />
-                <!-- Explanatory note -->
-                <text x="470" y="96" fill="#52525b" font-family="sans-serif" font-size="13">1. Dedicated BIOS USB Port</text>
-                <text x="470" y="116" fill="#71717a" font-family="sans-serif" font-size="12">(Outlined or labeled "BIOS")</text>
-                <text x="470" y="184" fill="#52525b" font-family="sans-serif" font-size="13">2. Physical Flashback Button</text>
-                <text x="470" y="204" fill="#71717a" font-family="sans-serif" font-size="12">(Hold for 3 seconds to start)</text>
-              </svg>
-              <figcaption>
-                <strong>Image 2:</strong> Annotated rear motherboard I/O diagram pointing to the
-                designated BIOS USB port and the physical BIOS Flashback button switch.
-              </figcaption>
-            </figure>
-
-            <ol start="13">
-              <li>Insert the prepared FAT32 USB flash drive into that exact designated BIOS USB port.</li>
-            </ol>
-
-            <h3>Phase 4: Executing the Flash Procedure</h3>
-            <ol start="14">
-              <li>
-                Ensure your power supply switch is turned <strong>ON</strong> (supplying standby
-                power to the motherboard), but do <strong>NOT</strong> power on the full system.
-              </li>
-              <li>
-                Press and hold the physical <strong>BIOS Flashback</strong> or
-                <strong>Q-Flash Plus</strong> button on the rear I/O panel for 3 seconds until the
-                nearby LED indicator begins flashing.
-              </li>
-              <li>
-                Observe the LED indicator light pattern: rapid blinking indicates the board is
-                reading the file; slower blinking indicates active flashing.
-              </li>
-            </ol>
-
-            <div class="callout-danger" role="alert">
-              <span class="callout-danger-title">Critical Danger: Do Not Interrupt Power</span>
-              <p>
-                Never unplug the power cable, turn off the PSU switch, or remove the USB drive while
-                the LED indicator is flashing. Interrupting the flash cycle will permanently brick
-                the motherboard BIOS chip, requiring professional hardware reprogramming.
-              </p>
-            </div>
-
-            <ol start="17">
-              <li>
-                Wait for the flashing LED indicator to stop blinking entirely or turn solid
-                green/off (typically takes 3 to 7 minutes), indicating that the BIOS update process
-                has successfully completed.
-              </li>
-            </ol>
-
-            <h3>Phase 5: Post-Update Verification and Configuration</h3>
-            <ol start="18">
-              <li>
-                Power on your system and immediately tap/spam the <code>Delete</code> or
-                <code>F2</code> key to enter the UEFI/BIOS setup utility. (Do this before anything
-                appears on screen so you do not miss the window when Fast Boot is enabled.)
-              </li>
-              <li>
-                Verify that the BIOS version number displayed on the main screen matches the new
-                version you installed.
-              </li>
-              <li>
-                <em>(Optional)</em> Re-enable your high-speed memory profiles (XMP / EXPO / DOCP),
-                and <em>(Necessary)</em> verify or reconfigure your storage boot priorities.
-              </li>
-              <li>Save changes and exit to boot successfully into your operating system.</li>
-            </ol>
-          </section>
-
-          <section id="glossary">
-            <h2>4. Glossary &amp; Explanation of Tools</h2>
-            <ul>
-              <li>
-                <strong>BIOS / UEFI:</strong> Basic Input/Output System / Unified Extensible
-                Firmware Interface; low-level firmware that initializes hardware before OS loading.
-              </li>
-              <li>
-                <strong>FAT32:</strong> File Allocation Table 32-bit; a legacy file system format
-                universally readable by motherboard firmware environments.
-              </li>
-              <li>
-                <strong>AGESA:</strong> AMD Generic Encapsulated Software Architecture; core
-                processor microcode provided to motherboard vendors for CPU stability.
-              </li>
-              <li>
-                <strong>POST:</strong> Power-On Self-Test; the diagnostic testing sequence executed
-                by firmware immediately after powering on.
-              </li>
-              <li>
-                <strong>BIOS Flashback:</strong> A hardware recovery feature allowing firmware
-                updates directly from a USB drive without an operating system, CPU, RAM, or GPU
-                installed.
-              </li>
-            </ul>
-          </section>
-
-          <section id="conclusion">
-            <h2>5. Conclusion &amp; Troubleshooting Appendix</h2>
-            <p>
-              Successfully updating or recovering your motherboard BIOS ensures your desktop
-              hardware operates reliably and performs at maximum stability across demanding gaming,
-              3D rendering, and local AI training workloads. By following these structured steps and
-              maintaining uninterrupted power, you protect your investment against hardware failure.
-            </p>
-
-            <h3>Troubleshooting Common Issues</h3>
-            <ul>
-              <li>
-                <strong>LED Flashes 3 Times and Stops:</strong> The motherboard cannot find the file.
-                Ensure the USB drive is formatted to FAT32 and the file is placed in the root
-                directory with the exact manufacturer-required filename.
-              </li>
-              <li>
-                <strong>LED Flashes Continuously for Over 15 Minutes:</strong> The flash process has
-                stalled. Power down, re-format the USB drive using a different brand of USB stick,
-                re-download the BIOS file, and retry.
-              </li>
-              <li>
-                <strong>System Fails to POST After Update:</strong> Clear the CMOS by shorting the
-                <code>JBAT1</code> pins or removing the CMOS coin-cell battery for 5 minutes to
-                reset configuration settings.
-              </li>
-            </ul>
-          </section>
-        </article>
+    <article class="document-sheet">
+      <div class="doc-title-center">
+        <h2>Step-by-Step Guide: Safely Updating and Recovering Your Motherboard BIOS Using a USB Drive</h2>
+        <p class="doc-byline">By: Mohammad Khan</p>
       </div>
-    </section>
+
+      <h3 class="doc-heading-black">Audience Analysis</h3>
+      <p>
+        The target audience for my interest spans a wide group of PC users (ages 16–55), ranging
+        from everyday gamers and custom PC builders to professional 3D animators, simulation
+        engineers, and local AI developers/researchers who train and run machine learning models on
+        custom desktop rigs. Users who decide to undertake a BIOS update usually fall into two
+        contexts: proactive upgraders (such as an AI developer updating microcode and AGESA
+        versions to stabilize heavy workloads, or support upgraded hardware) and reactive rescuers
+        (users whose systems are unbootable due to a failed flash or hardware mismatch). Readers
+        would possess baseline computer literacy, such as managing files in Windows Explorer,
+        identifying basic hardware components, and understanding file formats. Meanwhile, they are
+        not assumed to know specific motherboard file-renaming utilities, FAT32 partition formatting
+        nuances, or safe power states.
+      </p>
+      <p>
+        The psychological state and environment of the user will vary drastically based on their
+        goal. Proactive professionals, 3D artists, and AI engineers are typically working at an
+        organized desk, feeling calm and methodical as they prepare their workstation for its best
+        computational stability or new hardware compatibility. Conversely, users performing
+        emergency recovery are under high stress, and often struggling over getting all their
+        hardware components to work in-sync. They usually are using a secondary mobile device or
+        laptop to read instructions while distracted by status LEDs on their rig. Both users face
+        significant risks if distracted, such as accidentally interrupting power or restarting
+        mid-flash which makes clear warnings and visual guides necessary.
+      </p>
+      <p>
+        To accommodate both the professional and the troubleshooter, the document design will
+        emphasize extreme scannability and clear visual hierarchy. Crucial warnings (such as avoiding
+        power loss or using the exact designated BIOS port) will be isolated in bold callout boxes.
+        All instruction steps will utilize direct phrasing (e.g., Download, Extract, Rename,
+        Connect) to eliminate any ambiguity. High-resolution photographs and annotated close-ups of
+        motherboard rear I/O panels, specific BIOS Flashback buttons, and file renaming utilities
+        will guide the reader between digital software steps and physical hardware manipulation,
+        ensuring a smooth process regardless of their initial experience level.
+      </p>
+
+      <h3 class="doc-heading-blue">1. Introduction</h3>
+      <p>
+        The Basic Input/Output System (BIOS) or Unified Extensible Firmware Interface (UEFI) is the
+        foundational firmware that initializes your computer's hardware during the boot process
+        before handing control over to the operating system. Keeping your motherboard BIOS updated
+        is a crucial need for unlocking peak performance, enabling ReBAR for GPU efficiency,
+        stabilizing heavy multi-threaded 3D rendering workloads, and rescuing unbootable systems after
+        hardware failures. This guide will provide you with all the sequential instructions needed to
+        execute a safe BIOS update.
+      </p>
+
+      <h3 class="doc-heading-blue">2. Tools and Materials Required</h3>
+      <ul>
+        <li>
+          <strong>Secondary Computer / Internet Access:</strong> A functional computer with an
+          active internet browser to download necessary files.
+        </li>
+        <li>
+          <strong>USB Flash Drive:</strong> A standard USB 2.0 or 3.0 flash drive (preferably 16GB or
+          smaller, formatted to FAT32).
+        </li>
+        <li>
+          <strong>Motherboard Manual / Exact Model Number:</strong> Located on your motherboard box
+          or system receipt to ensure exact firmware compatibility.
+        </li>
+        <li>
+          <strong>Power Supply Unit (PSU):</strong> Ensuring stable continuous AC power connected to
+          the motherboard throughout the entire procedure.
+        </li>
+      </ul>
+
+      <h3 class="doc-heading-blue">3. Step-by-Step Instructions</h3>
+
+      <h4 class="doc-subheading">Phase 1: Downloading and Preparing the BIOS Firmware</h4>
+      <ol>
+        <li>
+          Identify your exact motherboard manufacturer and model name by checking your system
+          specifications or packaging. (You can find the name of the motherboard on itself near the
+          CPU’s location)`
+        </li>
+        <li>
+          Navigate to the official manufacturer support website using a web browser on your
+          secondary device.
+        </li>
+        <li>
+          Search for your specific motherboard model, navigate to the 'Support' or 'Downloads' tab,
+          and select 'BIOS/Firmware'.
+        </li>
+        <li>
+          Download the latest <em>stable</em> BIOS version (avoid 'Beta' versions unless required for
+          specific hardware compatibility).
+        </li>
+        <li>
+          Extract the downloaded .zip archive using File Explorer or 7-Zip to reveal the BIOS file
+          (it typically ends in a file extension matching your board model, such as .CAP, .Fxx, or
+          .ROM).
+        </li>
+      </ol>
+
+      <h4 class="doc-subheading">Phase 2: Formatting the USB Drive and Renaming the File</h4>
+      <ol start="6">
+        <li>Insert your USB flash drive into your working computer.</li>
+        <li>
+          Open Windows File Explorer, right-click the USB drive, and select 'Format'. Choose 'FAT32'
+          as the file system and click 'Start'.
+        </li>
+        <li>
+          Execute the manufacturer's provided renaming utility script (e.g., 'BIOSRenamer.exe')
+          included in the extracted folder, OR manually rename the BIOS file to the exact
+          standardized naming convention required by your manufacturer (you will find the name
+          needed on the site where you downloaded the file from).
+        </li>
+      </ol>
+
+      <div class="figure-placeholder">
+        <strong>Image 1:</strong> Screenshot of Windows File Explorer showing the extracted BIOS
+        file, and the manufacturer's renaming utility or manual file rename output highlighted in
+        the red box. (It will be of similar style, unless highlighted by the manufacter)
+      </div>
+
+      <div class="pdf-warning-box" role="alert">
+        <span class="pdf-warning-title">CRITICAL WARNING: FILE NAMING &amp; FORMATTING</span>
+        <p>
+          If the USB drive is not formatted strictly to FAT32, or if the BIOS file is incorrectly
+          renamed, the motherboard will fail to read the firmware during recovery, resulting in an
+          unresponsive system.
+        </p>
+      </div>
+
+      <ol start="9">
+        <li>
+          Copy the properly renamed BIOS file directly into the root directory of the USB drive (do
+          not place it inside any sub-folders).
+        </li>
+        <li>Safely eject the USB flash drive from your computer.</li>
+      </ol>
+
+      <h4 class="doc-subheading">Phase 3: Hardware Connection and Port Identification</h4>
+      <ol start="11">
+        <li>
+          Shut down your computer completely and disconnect all peripheral devices, keeping only the
+          power supply connected.
+        </li>
+        <li>
+          Locate the specialized BIOS Flashback USB port on the rear I/O panel of your motherboard
+          (typically outlined in white, labeled 'BIOS', or designated with a specific USB port
+          number in your motherboard’s manual).
+        </li>
+      </ol>
+
+      <div class="figure-placeholder">
+        <strong>Image 2:</strong> Photograph of the rear motherboard I/O panel with labels pointing
+        to the designated BIOS USB port and the physical BIOS Flashback button switch.
+      </div>
+
+      <ol start="13">
+        <li>Insert the prepared FAT32 USB flash drive into that exact designated BIOS USB port.</li>
+      </ol>
+
+      <h4 class="doc-subheading">Phase 4: Executing the Flash Procedure</h4>
+      <ol start="14">
+        <li>
+          Ensure your power supply switch is turned ON (supplying standby power to the motherboard),
+          but do <strong>NOT</strong> power on the full system.
+        </li>
+        <li>
+          Press and hold the physical 'BIOS Flashback' or 'Q-Flash Plus' button on the rear I/O
+          panel for 3 seconds until the nearby LED indicator begins flashing.
+        </li>
+        <li>
+          Observe the LED indicator light pattern: rapid blinking indicates reading the file; slower
+          blinking indicates active flashing.
+        </li>
+      </ol>
+
+      <div class="pdf-warning-box" role="alert">
+        <span class="pdf-warning-title">CRITICAL DANGER: DO NOT INTERRUPT POWER</span>
+        <p>
+          Never unplug the power cable, turn off the PSU switch, or remove the USB drive while the
+          LED indicator is flashing. Interrupting the flash cycle will permanently brick the
+          motherboard BIOS chip, requiring professional hardware reprogramming.
+        </p>
+      </div>
+
+      <ol start="17">
+        <li>
+          Wait for the flashing LED indicator to stop blinking entirely or turn solid green/off
+          (typically takes 3 to 7 minutes), indicating that the BIOS update process has successfully
+          completed.
+        </li>
+      </ol>
+
+      <h4 class="doc-subheading">Phase 5: Post-Update Verification and Configuration</h4>
+      <ol start="18">
+        <li>
+          Power on your system and immediately tap/spam the 'Delete' or 'F2' key to enter the
+          UEFI/BIOS setup utility (You want to do this before anything even appears on screen to
+          ensure you enter BIOS even with a fast boot).
+        </li>
+        <li>
+          Verify that the BIOS version number displayed on the main screen matches the new version
+          you installed.
+        </li>
+        <li>
+          <strong>(Optional)</strong> Re-enable your high-speed memory profiles (XMP / EXPO / DOCP),
+          and <strong>(Necessary)</strong> configure your storage boot priorities.
+        </li>
+        <li>Save changes and exit to boot successfully into your operating system.</li>
+      </ol>
+
+      <h3 class="doc-heading-blue">4. Glossary &amp; Explanation of Tools</h3>
+      <ul>
+        <li>
+          <strong>BIOS / UEFI:</strong> Basic Input/Output System / Unified Extensible Firmware
+          Interface; low-level firmware that initializes hardware before OS loading.
+        </li>
+        <li>
+          <strong>FAT32:</strong> File Allocation Table 32-bit; a legacy file system format
+          universally readable by motherboard firmware environments.
+        </li>
+        <li>
+          <strong>AGESA:</strong> AMD Generic Encapsulated Software Architecture; core processor
+          microcode provided to motherboard vendors for CPU stability.
+        </li>
+        <li>
+          <strong>POST:</strong> Power-On Self-Test; the diagnostic testing sequence executed by
+          firmware immediately after powering on.
+        </li>
+        <li>
+          <strong>BIOS Flashback:</strong> A hardware recovery feature allowing firmware update
+          directly from a USB drive without an operating system, CPU, RAM, or GPU installed.
+        </li>
+      </ul>
+
+      <h3 class="doc-heading-blue">5. Conclusion &amp; Troubleshooting Appendix</h3>
+      <p>
+        Successfully updating or recovering your motherboard BIOS ensures your desktop hardware one,
+        operates in the first place, and second, operates at maximum stability and efficiency across
+        demanding gaming, 3D rendering, and local AI training workloads. By following these
+        structured steps and maintaining uninterrupted power, you protect your investment against
+        hardware failure.
+      </p>
+
+      <h4 class="doc-subheading" style="color:#1d4ed8;">Troubleshooting Common Issues</h4>
+      <ul>
+        <li>
+          <strong>LED Flashes 3 Times and Stops:</strong> The motherboard cannot find the file.
+          Ensure the USB drive is formatted to FAT32 and the file is in the root directory with the
+          correct filename.
+        </li>
+        <li>
+          <strong>LED Flashes Continuously for Over 15 Minutes:</strong> The flash process has
+          stalled. Power down, re-format the USB drive using a different brand of USB stick,
+          re-download the BIOS file, and retry.
+        </li>
+        <li>
+          <strong>System Fails to POST After Update:</strong> Clear the CMOS by shorting the JBAT1
+          pins or removing the CMOS coin cell battery for 5 minutes to reset configuration settings.
+        </li>
+      </ul>
+    </article>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="current-year">2026</span> Mohammad Khan. Hosted on GitHub Pages.</p>
-      <a href="#top" class="back-to-top">Back to top ↑</a>
+      <p>© <span id="current-year">2026</span> Mohammad Khan</p>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
 

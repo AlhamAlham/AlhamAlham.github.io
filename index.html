@@ -3,14 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mohammad Khan — Digital Portfolio (ENC 3241)</title>
+  <title>Mohammad Khan — Digital Portfolio</title>
   <meta name="description" content="Digital portfolio of Mohammad Khan, Computer Science and Computational Physics undergraduate at the University of Central Florida." />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -18,398 +13,181 @@
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Mohammad Khan Home">
-        <span class="brand-mark" aria-hidden="true">MK</span>
-        <span class="brand-name">Mohammad Khan</span>
-      </a>
+      <a class="brand" href="index.html">Mohammad Khan</a>
 
       <nav class="nav-links" aria-label="Primary navigation">
-        <a class="is-active" href="index.html">About</a>
+        <a class="is-active" href="index.html">Home</a>
         <a href="instructions.html">Instructions</a>
         <a href="resume.html">Resume</a>
         <a href="proposal.html">Proposal</a>
-        <a href="projects.html">Projects</a>
       </nav>
 
-      <div class="header-actions">
-        <span class="status-pill">
-          <span class="status-dot" aria-hidden="true"></span>
-          UCF · CS &amp; Physics
-        </span>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="mobile-nav"
-          aria-label="Toggle navigation menu"
-        >
-          <span></span>
-          <span></span>
-        </button>
-      </div>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
     </div>
 
     <div class="mobile-nav" id="mobile-nav" hidden>
       <div class="container mobile-nav-inner">
-        <a href="index.html">About</a>
+        <a href="index.html">Home</a>
         <a href="instructions.html">Instructions</a>
         <a href="resume.html">Resume</a>
         <a href="proposal.html">Proposal</a>
-        <a href="projects.html">Projects</a>
       </div>
     </div>
   </header>
 
-  <main id="main-content">
-    <!-- About Me / Hero -->
-    <section class="hero section">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <p class="eyebrow">Digital Portfolio · ENC 3241 Technical Writing</p>
-          <h1 class="hero-title">
-            Mohammad Khan — <em>Computer Science</em> &amp; Computational Physics.
-          </h1>
-          <p class="hero-lead">
-            I am an undergraduate double major at the University of Central Florida (Class of 2027,
-            Dean's List 4/4) focusing on distributed software systems, applied AI, and scientific
-            computing.
-          </p>
-          <p class="hero-lead">
-            This portfolio presents my technical writing samples from ENC 3241 alongside engineering
-            and research work spanning cloud-native orchestration, computer vision, and numerical
-            physics simulations.
-          </p>
-          <div class="hero-cta">
-            <a class="btn btn-primary" href="#assignments">
-              View Course Assignments ↓
-            </a>
-            <a class="btn btn-secondary" href="projects.html">
-              Software &amp; Research Projects →
-            </a>
-          </div>
-        </div>
-
-        <aside class="spec-card" aria-label="Academic and technical profile">
-          <div class="spec-header">
-            <span class="mono-label">PROFILE // UCF</span>
-            <span class="mono-label">DEAN'S LIST 4/4</span>
-          </div>
-          <dl class="spec-list">
-            <div class="spec-row">
-              <dt>University</dt>
-              <dd>University of Central Florida (Orlando, FL)</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Majors</dt>
-              <dd>B.S. Computer Science &amp; B.S. Computational Physics</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Timeline</dt>
-              <dd>August 2023 – In Progress</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Core Stack</dt>
-              <dd>Python, Java, C, JavaScript, Fortran, Docker</dd>
-            </div>
-            <div class="spec-row">
-              <dt>Focus Areas</dt>
-              <dd>Cloud Workflows, Computer Vision, Numerical Modeling</dd>
-            </div>
-          </dl>
-        </aside>
-      </div>
+  <main id="main-content" class="container">
+    <section class="page-intro">
+      <h1>About Me</h1>
+      <p class="subtitle">
+        Mohammad Khan · B.S. Computer Science &amp; B.S. Computational Physics · University of Central Florida
+      </p>
+      <p>
+        I am an undergraduate double major at the University of Central Florida (08/2023 – In Progress)
+        pursuing degrees in Computer Science and Computational Physics, with Dean's List recognition
+        in 7 out of 8 semesters.
+      </p>
+      <p>
+        This digital portfolio presents my technical writing samples from ENC 3241 alongside my
+        software engineering and computational physics projects. Use the navigation menu above or the
+        links below to view each assignment on its own page.
+      </p>
     </section>
 
-    <!-- 01 / Course Assignments Directory -->
-    <section class="section section-tinted" id="assignments">
-      <div class="container">
-        <div class="section-header">
+    <section class="home-section" id="assignments">
+      <h2>Course Assignments</h2>
+      <div class="assignment-list">
+        <div class="assignment-link-card">
           <div>
-            <span class="section-index">01 / ENC 3241 Portfolio</span>
-            <h2 class="section-title">Technical Writing Assignments</h2>
+            <h3>Instructions Assignment</h3>
+            <p>
+              Step-by-step guide to safely updating and recovering a motherboard BIOS using a USB
+              flash drive.
+            </p>
           </div>
-          <p class="section-subtitle">
-            Each assignment is hosted on its own dedicated page with context, clear formatting, and
-            direct navigation.
-          </p>
+          <a href="instructions.html">View Instructions →</a>
         </div>
 
-        <div class="assignments-grid">
-          <article class="assignment-card">
-            <div>
-              <span class="mono-label">ASSIGNMENT 01 · INSTRUCTIONS</span>
-              <h3>Motherboard BIOS Update &amp; Recovery Guide</h3>
-              <p>
-                A step-by-step procedural guide written for both proactive workstation builders and
-                users performing emergency BIOS recovery via USB Flashback.
-              </p>
-            </div>
-            <a class="card-cta" href="instructions.html">Read Instructions Page →</a>
-          </article>
-
-          <article class="assignment-card">
-            <div>
-              <span class="mono-label">ASSIGNMENT 02 · PROTECTED</span>
-              <h3>Professional Resume</h3>
-              <p>
-                Updated technical resume detailing UCF coursework, distributed systems projects, and
-                technical skills. Password-protected to safeguard personal contact information.
-              </p>
-            </div>
-            <a class="card-cta" href="resume.html">Unlock Resume Page →</a>
-          </article>
-
-          <article class="assignment-card">
-            <div>
-              <span class="mono-label">ASSIGNMENT 03 · PROPOSAL</span>
-              <h3>1D Soliton Computational Physics Proposal</h3>
-              <p>
-                Undergraduate research proposal mentored by Dr. Costas Efthimiou modeling nonlinear
-                soliton collisions using Python, Fortran, and finite-difference methods.
-              </p>
-            </div>
-            <a class="card-cta" href="proposal.html">Read Proposal Page →</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 02 / Education & Coursework -->
-    <section class="section" id="education">
-      <div class="container">
-        <div class="section-header">
+        <div class="assignment-link-card">
           <div>
-            <span class="section-index">02 / Education</span>
-            <h2 class="section-title">University of Central Florida</h2>
+            <h3>Resume</h3>
+            <p>
+              Technical resume detailing UCF coursework, software projects, and skills (password
+              protected).
+            </p>
           </div>
-          <p class="section-subtitle">
-            Dual Bachelor of Science degrees in Computer Science and Computational Physics (08/2023 –
-            In Progress) · Dean's List: 4/4 semesters.
-          </p>
+          <a href="resume.html">View Resume →</a>
         </div>
 
-        <div class="coursework-grid">
-          <article class="course-card">
-            <span class="mono-label">COMPUTER SCIENCE</span>
-            <h3>Core CS Coursework</h3>
-            <ul>
-              <li>Data Structures</li>
-              <li>Systems Software</li>
-              <li>Object-Oriented Programming</li>
-              <li>Computer Logic &amp; Organization</li>
-              <li>Artificial Intelligence</li>
-            </ul>
-          </article>
-
-          <article class="course-card">
-            <span class="mono-label">MATHEMATICS</span>
-            <h3>Applied Math Foundation</h3>
-            <ul>
-              <li>Multi-variable Calculus</li>
-              <li>Ordinary Differential Equations</li>
-              <li>Matrix &amp; Linear Algebra</li>
-              <li>Numerical Methods</li>
-            </ul>
-          </article>
-
-          <article class="course-card">
-            <span class="mono-label">COMPUTATIONAL PHYSICS</span>
-            <h3>Physics Coursework</h3>
-            <ul>
-              <li>Classical Mechanics I &amp; II</li>
-              <li>Electricity &amp; Magnetism</li>
-              <li>Intro to Quantum Mechanics</li>
-              <li>Special Relativity</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 03 / Experience & Applied Projects -->
-    <section class="section section-tinted" id="experience">
-      <div class="container">
-        <div class="section-header">
+        <div class="assignment-link-card">
           <div>
-            <span class="section-index">03 / Experience &amp; Projects</span>
-            <h2 class="section-title">Selected Engineering Work</h2>
+            <h3>Proposal Assignment</h3>
+            <p>
+              Undergraduate research proposal on computational modeling of soliton interactions and
+              nonlinear perturbations in 1D string systems.
+            </p>
           </div>
-          <p class="section-subtitle">
-            Collaborative industry work, distributed cloud projects, and full-stack applications.
-            <a href="projects.html" style="color: var(--accent); font-weight: 600;">Explore full project case studies →</a>
-          </p>
-        </div>
-
-        <div class="timeline">
-          <article class="timeline-item">
-            <div class="timeline-meta">
-              <span class="timeline-date">February 2025</span>
-              <span class="timeline-location">Cloud &amp; Quantum Systems</span>
-            </div>
-            <div class="timeline-body">
-              <h3>Quantum Workflow Orchestrator</h3>
-              <p>
-                Designed a cloud-native orchestration platform in Python and Django REST to manage
-                multi-stage quantum workflows—circuit generation, transpilation, Qiskit simulation,
-                and post-processing—containerized with Docker and scaled on Kubernetes.
-              </p>
-              <ul class="tag-list">
-                <li>Python</li>
-                <li>Django REST</li>
-                <li>Qiskit</li>
-                <li>Docker</li>
-                <li>Kubernetes</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-meta">
-              <span class="timeline-date">Aug 2024 – Jan 2025</span>
-              <span class="timeline-location">Collaboration with Lenovo</span>
-            </div>
-            <div class="timeline-body">
-              <h3>AI-Powered Security Camera</h3>
-              <p>
-                Collaborated with Lenovo to develop an intelligent retail security camera system.
-                Implemented customer pathway heat-mapping in Python and built a TensorFlow and
-                KaiduAI framework to help identify store theft.
-              </p>
-              <ul class="tag-list">
-                <li>Python</li>
-                <li>TensorFlow</li>
-                <li>KaiduAI</li>
-                <li>Computer Vision</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="timeline-item">
-            <div class="timeline-meta">
-              <span class="timeline-date">June 2024</span>
-              <span class="timeline-location">Full-Stack Web</span>
-            </div>
-            <div class="timeline-body">
-              <h3>Interactive 3D Portfolio</h3>
-              <p>
-                Built a full-stack React and Three.js web application featuring interactive 3D
-                objects, Framer Motion animations, Tailwind CSS styling, and real-time EmailJS
-                notifications.
-              </p>
-              <ul class="tag-list">
-                <li>Three.js</li>
-                <li>React</li>
-                <li>Tailwind CSS</li>
-                <li>Framer Motion</li>
-              </ul>
-            </div>
-          </article>
+          <a href="proposal.html">View Proposal →</a>
         </div>
       </div>
     </section>
 
-    <!-- 04 / Technical Skills & Accomplishments -->
-    <section class="section" id="skills">
-      <div class="container">
-        <div class="section-header">
-          <div>
-            <span class="section-index">04 / Skills &amp; Recognition</span>
-            <h2 class="section-title">Technical Capabilities</h2>
-          </div>
-          <p class="section-subtitle">
-            Programming languages, scientific libraries, infrastructure tools, and academic honors.
-          </p>
-        </div>
+    <section class="home-section" id="education">
+      <h2>Education &amp; Coursework</h2>
+      <div class="entry-block">
+        <h3>University of Central Florida — Orlando, FL</h3>
+        <p class="entry-meta">
+          B.S. Computer Science &amp; B.S. Computational Physics · 08/2023 – In Progress · Dean's List: 7/8
+        </p>
+      </div>
+      <ul>
+        <li>
+          <strong>Computer Science:</strong> Data Structures, Systems Software, Object-Oriented
+          Programming, Computer Logic &amp; Organization, Artificial Intelligence
+        </li>
+        <li>
+          <strong>Mathematics:</strong> Multi-variable Calculus, Ordinary Differential Equations,
+          Matrix &amp; Linear Algebra, Numerical Methods
+        </li>
+        <li>
+          <strong>Physics:</strong> Classical Mechanics I &amp; II, Electricity &amp; Magnetism, Intro
+          to Quantum Mechanics, Special Relativity
+        </li>
+      </ul>
+    </section>
 
-        <div class="stack-table">
-          <div class="stack-row">
-            <div class="stack-category">Languages</div>
-            <div class="stack-items">
-              <span>Python</span>
-              <span>Java</span>
-              <span>C</span>
-              <span>JavaScript</span>
-              <span>Fortran</span>
-              <span>HTML / CSS</span>
-            </div>
-          </div>
-          <div class="stack-row">
-            <div class="stack-category">Frameworks &amp; Libraries</div>
-            <div class="stack-items">
-              <span>React</span>
-              <span>Node.js</span>
-              <span>Django</span>
-              <span>Flask</span>
-              <span>TensorFlow</span>
-              <span>NumPy</span>
-              <span>pandas</span>
-              <span>Matplotlib</span>
-            </div>
-          </div>
-          <div class="stack-row">
-            <div class="stack-category">Cloud, Tools &amp; LaTeX</div>
-            <div class="stack-items">
-              <span>Docker</span>
-              <span>Kubernetes (Basic)</span>
-              <span>RESTful APIs</span>
-              <span>Git</span>
-              <span>LaTeX</span>
-              <span>Veusz</span>
-            </div>
-          </div>
-          <div class="stack-row">
-            <div class="stack-category">Honors &amp; Leadership</div>
-            <div class="stack-items">
-              <span>UCF Dean's List (4/4)</span>
-              <span>Hackathon @ UCF (Security &amp; Cryptography)</span>
-              <span>Mu Alpha Theta (Round 2 District Qualifier)</span>
-              <span>Problem Solving &amp; Leadership</span>
-            </div>
-          </div>
-        </div>
+    <section class="home-section" id="experience">
+      <h2>Projects &amp; Experience</h2>
+
+      <div class="entry-block">
+        <h3>Quantum Workflow Orchestrator</h3>
+        <p class="entry-meta">Python, Django REST, Qiskit, Docker, Kubernetes · February 2025</p>
+        <p>
+          Designed a cloud-native orchestration platform for executing reproducible multi-stage
+          quantum computing workflows across distributed infrastructure using Django REST APIs, Qiskit
+          simulators, Docker containers, and Kubernetes parallel job execution.
+        </p>
+      </div>
+
+      <div class="entry-block">
+        <h3>AI-Powered Security Camera</h3>
+        <p class="entry-meta">Python, TensorFlow, KaiduAI · August 2024 – January 2025</p>
+        <p>
+          Worked with Lenovo to develop an intelligent security camera system for businesses,
+          implementing customer pathway heat-maps in Python and building a framework to identify
+          in-store theft.
+        </p>
+      </div>
+
+      <div class="entry-block">
+        <h3>3D Portfolio Web Application</h3>
+        <p class="entry-meta">Three.js, React, Tailwind CSS, Framer Motion · June 2024</p>
+        <p>
+          Developed a full-stack web application using Three.js, React, and Framer Motion to render
+          interactive 3D objects, paired with EmailJS for real-time form submissions and email
+          notifications.
+        </p>
       </div>
     </section>
 
-    <!-- 05 / Contact -->
-    <section class="section section-tinted contact-section" id="contact">
-      <div class="container contact-inner">
-        <div>
-          <span class="section-index">05 / Contact</span>
-          <h2 class="contact-title">Get in touch.</h2>
-          <p class="contact-lead">
-            Available for software engineering internships, computational research collaborations,
-            and technical project inquiries.
-          </p>
-        </div>
+    <section class="home-section" id="skills">
+      <h2>Technical Skills &amp; Accomplishments</h2>
+      <ul>
+        <li><strong>Languages:</strong> Java, JavaScript, Python, C, HTML/CSS, Fortran</li>
+        <li><strong>Frameworks:</strong> React, Node.js, Django, Flask, TensorFlow, NumPy</li>
+        <li><strong>Cloud &amp; DevOps:</strong> Docker, Kubernetes (basic), RESTful APIs</li>
+        <li><strong>Libraries &amp; Scientific Tools:</strong> Matplotlib, pandas, NumPy, Veusz, LaTeX, Git</li>
+        <li>
+          <strong>Accomplishments &amp; Activities:</strong> Dean's List (7/8), Hackathon @ UCF
+          (software breaching techniques and cryptography), Mu Alpha Theta Math Competition
+          (qualified to Round 2 District), Problem Solving, Organization, and Leadership
+        </li>
+      </ul>
+    </section>
 
-        <div class="contact-actions">
-          <div class="email-box">
-            <span class="email-text" id="email-address">alhamdkhan888@gmail.com</span>
-            <button class="btn btn-primary btn-sm" type="button" id="copy-email-btn">
-              Copy Email
-            </button>
-          </div>
-
-          <div class="social-links">
-            <a href="https://github.com/AlhamAlham" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-            <a href="resume.html">Protected Resume →</a>
-            <a href="mailto:alhamdkhan888@gmail.com">Send Email ↗</a>
-          </div>
-        </div>
-      </div>
+    <section class="home-section" id="contact">
+      <h2>Contact</h2>
+      <p>
+        Email: <a href="mailto:alhamdkhan888@gmail.com">alhamdkhan888@gmail.com</a><br />
+        GitHub: <a href="https://github.com/AlhamAlham" target="_blank" rel="noopener noreferrer">github.com/AlhamAlham</a>
+      </p>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="current-year">2026</span> Mohammad Khan. Hosted on GitHub Pages.</p>
-      <a href="#top" class="back-to-top">Back to top ↑</a>
+      <p>© <span id="current-year">2026</span> Mohammad Khan</p>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
-
-  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
-    Email copied to clipboard
-  </div>
 
   <script src="js/main.js"></script>
 </body>

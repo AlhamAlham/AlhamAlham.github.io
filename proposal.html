@@ -4,13 +4,8 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Proposal Assignment — Mohammad Khan</title>
-  <meta name="description" content="Undergraduate research proposal on computational modeling of soliton interactions and nonlinear perturbations in 1D string systems." />
+  <meta name="description" content="Proposal assignment: Computational modeling of soliton interactions and nonlinear perturbations in 1D string systems." />
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
-
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
@@ -18,616 +13,298 @@
 
   <header class="site-header" id="top">
     <div class="container header-inner">
-      <a class="brand" href="index.html" aria-label="Mohammad Khan Home">
-        <span class="brand-mark" aria-hidden="true">MK</span>
-        <span class="brand-name">Mohammad Khan</span>
-      </a>
+      <a class="brand" href="index.html">Mohammad Khan</a>
 
       <nav class="nav-links" aria-label="Primary navigation">
-        <a href="index.html">About</a>
+        <a href="index.html">Home</a>
         <a href="instructions.html">Instructions</a>
         <a href="resume.html">Resume</a>
         <a class="is-active" href="proposal.html">Proposal</a>
-        <a href="projects.html">Projects</a>
       </nav>
 
-      <div class="header-actions">
-        <span class="status-pill">
-          <span class="status-dot" aria-hidden="true"></span>
-          UCF · CS &amp; Physics
-        </span>
-        <button
-          class="menu-toggle"
-          type="button"
-          aria-expanded="false"
-          aria-controls="mobile-nav"
-          aria-label="Toggle navigation menu"
-        >
-          <span></span>
-          <span></span>
-        </button>
-      </div>
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+      </button>
     </div>
 
     <div class="mobile-nav" id="mobile-nav" hidden>
       <div class="container mobile-nav-inner">
-        <a href="index.html">About</a>
+        <a href="index.html">Home</a>
         <a href="instructions.html">Instructions</a>
         <a href="resume.html">Resume</a>
         <a href="proposal.html">Proposal</a>
-        <a href="projects.html">Projects</a>
       </div>
     </div>
   </header>
 
-  <main id="main-content">
-    <section class="page-hero">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Breadcrumb">
-          <a href="index.html">Home</a>
-          <span aria-hidden="true">/</span>
-          <span>Proposal Assignment</span>
-        </nav>
-        <h1 class="page-title">Waves in Motion: Computational Modeling of Soliton Interactions and Nonlinear Perturbations in 1D String Systems</h1>
-        <div class="assignment-intro-box">
-          <p>
-            <strong>About This Assignment:</strong> For the ENC 3241 Proposal Assignment, I wrote an
-            undergraduate research grant proposal mentored by Dr. Costas Efthimiou in the UCF
-            Department of Physics. The proposal outlines a 15-week computational study combining
-            Python, Fortran, and finite-difference time-domain methods to measure energy conservation
-            and phase shifts during damped soliton collisions.
-          </p>
-        </div>
+  <main id="main-content" class="container">
+    <section class="page-intro">
+      <h1>Proposal Assignment</h1>
+      <div class="intro-box">
+        <p>
+          For the ENC 3241 Proposal Assignment, I authored an undergraduate research proposal
+          mentored by Dr. Costas Efthimiou in the UCF Department of Physics. The proposal outlines a
+          15-week computational physics study using Python, Fortran, and finite-difference methods to
+          analyze energy conservation and phase shifts during soliton collisions.
+        </p>
       </div>
     </section>
 
-    <section class="section">
-      <div class="container doc-layout">
-        <aside class="doc-toc" aria-label="Proposal sections">
-          <p class="doc-toc-title">Sections</p>
-          <ul>
-            <li><a href="#prop-title">1. Title &amp; Mentor</a></li>
-            <li><a href="#prop-objective">2. Project Objective</a></li>
-            <li><a href="#prop-background">3. Background &amp; Significance</a></li>
-            <li><a href="#prop-methods">4. Research Methods</a></li>
-            <li><a href="#prop-outcomes">5. Expected Outcome</a></li>
-            <li><a href="#prop-literature">6. Literature Review</a></li>
-            <li><a href="#prop-preliminary">7. Preliminary Work</a></li>
-            <li><a href="#prop-irb">8. IRB/IACUC Statement</a></li>
-            <li><a href="#prop-budget">9. Budget</a></li>
-          </ul>
-        </aside>
+    <div class="doc-actions">
+      <button class="btn" type="button" onclick="window.print()">Print / Save PDF</button>
+    </div>
 
-        <div>
-          <div class="doc-toolbar">
-            <div class="tab-group" role="tablist" aria-label="Proposal version">
-              <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-version-tab="final">
-                Finalized Version
-              </button>
-              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-version-tab="draft">
-                Submitted Draft
-              </button>
-            </div>
-            <button class="btn btn-secondary btn-sm" type="button" onclick="window.print()">
-              Print / Save PDF
-            </button>
-          </div>
+    <article class="document-sheet">
+      <h2 class="doc-heading-black" style="margin-top:0;">1. Project Title and Faculty Mentor</h2>
+      <p>
+        <strong>Project Title:</strong> Waves in Motion: Computational Modeling of Soliton
+        Interactions and Nonlinear Perturbations in 1D String Systems
+      </p>
+      <p>
+        <strong>Faculty Mentor:</strong> Dr. Costas Efthimiou, Department of Physics, University of
+        Central Florida
+      </p>
 
-          <!-- FINALIZED VERSION -->
-          <article class="doc-paper" id="proposal-final">
-            <div class="doc-header-meta">
-              <span>APPLICANT: MOHAMMAD KHAN</span>
-              <span>FINALIZED RESEARCH PROPOSAL</span>
-            </div>
+      <h2 class="doc-heading-black">2. Project Objective or Aim</h2>
+      <p>
+        This project explores how solitary waves, also called solitons, interact under nonlinear
+        damping in one-dimensional string systems. A soliton is defined as a localized traveling
+        wave pulse that maintains its form as it travels. Introductory physics courses teach linear
+        wave equations, but nonlinear wave equations, such as the Korteweg-de Vries (KdV) and the
+        sine-Gordon equations, generate interactions and dispersing dynamics that rarely have
+        analytical solutions. This project intends to (1) develop a Python and Fortran computer
+        simulation to solve the equations using numerical methods on a grid, (2) examine the effects
+        of amplitude, velocity, and nonlinearity on conservation of energy when solitons collide,
+        and (3) report the resulting phase shifts (a minor shift in the position of a pulse due to
+        collision) and energy loss with the use of Veusz, a scientific graphing software, and LaTeX,
+        a document preparation system.
+      </p>
 
-            <section id="prop-title">
-              <h2>1. Project Title and Faculty Mentor</h2>
-              <p>
-                <strong>Project Title:</strong> Waves in Motion: Computational Modeling of Soliton
-                Interactions and Nonlinear Perturbations in 1D String Systems
-              </p>
-              <p>
-                <strong>Faculty Mentor:</strong> Dr. Costas Efthimiou, Department of Physics,
-                University of Central Florida
-              </p>
-            </section>
+      <h2 class="doc-heading-black">3. Project Background and Significance</h2>
+      <p>
+        The idea of waves is one of the most broadly applicable concepts in physics, and the linear
+        wave theory is a solid foundation of physics. A linear wave is a wave where doubling the
+        amplitude will double the impact, and where waves pass each other without leaving any trace
+        of the collision. Many systems in reality do not satisfy these properties. For example,
+        waves in shallow-water channels, light waves in optical fibers, and vibrations in chains of
+        atoms all have nonlinear properties, whereby the strength of the wave depends on its
+        movement (Whitham, 2011). In such systems, nonlinearity can counterbalance dispersion—the
+        spreading out of a wave—and produce a compact pulse known as a soliton capable of traveling
+        long distances without change in shape (Drazin &amp; Johnson, 1989).
+      </p>
+      <p>
+        The importance of solitons was discovered after the numerical experiment of Zabusky and
+        Kruskal (1965), which showed that pulses emerge from collisions unchanged, almost like
+        particles. Since the analytical solutions can be obtained only for specific cases, the
+        following developments include the creation of advanced analytical methods (Ablowitz &amp;
+        Clarkson, 1991). The most realistic cases, in particular with the presence of damping,
+        require computer simulations to this day, as does this project. Thus, this project studies
+        how nonlinearity and damping influence the collision of solitons.
+      </p>
+      <p>
+        The theoretical framework combines classical mechanics, which describes how forces move a
+        vibrating string, with differential equations, which express that motion mathematically, and
+        numerical analysis, the study of reliable computer approximation. The project uses a general
+        nonlinear wave equation:
+      </p>
+      <p class="equation-line">∂²u/∂t² = c² ∂²u/∂x² − f(u, ∂u/∂x)</p>
+      <p>
+        Here, u is the height of the string at position x and time t, c is the wave speed, and f
+        represents nonlinear restoring forces and damping, meaning forces that pull the string back
+        and gradually remove its energy. To solve this equation, I will use the finite-difference
+        time-domain method, which divides the string into small grid points and advances the wave
+        forward in small time steps (Press et al., 2007; Strikwerda, 2004).
+      </p>
+      <p>
+        This work matters to UCF because it links mathematical physics with computer programming, two
+        skills central to undergraduate research. It will produce open-source code that instructors
+        can potentially use in computational physics courses to help students see abstract
+        mathematics in action. The study will also set clear benchmarks for how much energy error
+        appears at different grid sizes, giving other undergraduates a reproducible template for
+        their own modeling projects.
+      </p>
 
-            <section id="prop-objective">
-              <h2>2. Project Objective or Aim</h2>
-              <p>
-                This project explores how solitary waves, also called solitons, interact under
-                nonlinear damping in one-dimensional string systems. A soliton is a localized
-                traveling wave pulse that maintains its shape as it propagates. While introductory
-                physics courses focus on linear wave equations, nonlinear equations such as the
-                Korteweg-de Vries (KdV) and sine-Gordon equations produce collision dynamics and
-                dispersion behavior that rarely admit closed-form analytical solutions.
-              </p>
-              <p>Specifically, this project aims to:</p>
-              <ol>
-                <li>
-                  Develop a Python and Fortran computer simulation to solve nonlinear wave equations
-                  using finite-difference numerical methods on a spatial-temporal grid.
-                </li>
-                <li>
-                  Examine how amplitude, velocity, and nonlinear damping influence energy
-                  conservation when two solitons collide.
-                </li>
-                <li>
-                  Report the resulting phase shifts (small positional shifts caused by collision) and
-                  energy loss using Veusz for scientific graphing and LaTeX for technical
-                  documentation.
-                </li>
-              </ol>
-            </section>
+      <h2 class="doc-heading-black">4. Research Methods</h2>
+      <p>
+        The project takes place over one 15-week semester and has four phases. Each phase builds on
+        the one before it.
+      </p>
+      <p>
+        Phase 1: Formulation and Algorithm Design (Weeks 1–4). I will translate the wave equation
+        into grid-based formulas that a computer can solve, including versions with cubic
+        nonlinearity, which means a force that grows with the cube of the string’s displacement. I
+        will then run a stability analysis (the von Neumann method) to find how large each time step
+        may be compared with the grid spacing. This limit is known as the Courant-Friedrichs-Lewy
+        (CFL) condition (Courant et al., 1967). Without this step, small numerical errors can grow
+        until the results are meaningless.
+      </p>
+      <p>
+        Phase 2: Code Implementation (Weeks 5–8). I will write the simulation in Python and Fortran.
+        Fortran is a language built for fast numerical work, so it will update the grid at each time
+        step, while Python scripts will set up starting conditions, such as a smooth bell-shaped
+        pulse, and run batches of simulations with different settings. Splitting the work this way
+        keeps the code fast and easy to modify. I will check the code against known exact solutions
+        of the KdV equation (Drazin &amp; Johnson, 1989) to confirm it is correct before trusting new
+        results.
+      </p>
+      <p>
+        Phase 3: Simulations and Data Collection (Weeks 9–11). I will run simulations in which two
+        pulses collide, varying their height, speed, and nonlinear strength. In each run I will
+        record the kinetic energy (energy of motion), potential energy (energy stored in the
+        stretched string), and momentum before and after the collision, and I will log wave height
+        over time. Comparing these values shows how much energy is conserved or lost.
+      </p>
+      <p>
+        Phase 4: Visualization and Documentation (Weeks 12–15). I will turn the raw data into clear
+        graphs with Veusz, including plots that show how a pulse’s position and speed change
+        together over time. I will then write the final report in LaTeX and prepare the poster for
+        the SURE showcase. Weeks 14 and 15 will be reserved for revision and for feedback from my
+        faculty mentor.
+      </p>
 
-            <section id="prop-background">
-              <h2>3. Project Background and Significance</h2>
-              <p>
-                Waves are one of the most broadly applicable concepts in physics, and linear wave
-                theory provides an essential foundation. In a linear wave system, doubling the
-                amplitude doubles the response, and waves pass through one another without leaving any
-                lasting trace of their collision. Many physical systems do not obey these rules.
-                Waves in shallow-water channels, optical pulses in fibers, and vibrations along
-                atomic chains all exhibit nonlinear properties where wave behavior depends on local
-                displacement and motion (Whitham, 2011). In such media, nonlinearity can balance
-                dispersion—the natural spreading of a wave—producing a compact pulse called a soliton
-                that travels long distances without losing its form (Drazin &amp; Johnson, 1989).
-              </p>
-              <p>
-                The significance of solitons emerged from the numerical experiments of Zabusky and
-                Kruskal (1965), which demonstrated that colliding pulses emerge unchanged, behaving
-                much like particles. Although exact analytical methods were later developed for
-                idealized cases (Ablowitz &amp; Clarkson, 1991), realistic models that include
-                nonlinear damping still require numerical simulation. This project investigates how
-                nonlinearity and damping shape soliton collisions in 1D systems.
-              </p>
-              <p>
-                The theoretical framework integrates classical mechanics, differential equations, and
-                numerical analysis through a general nonlinear wave equation:
-              </p>
-              <div class="equation-block" aria-label="Nonlinear wave equation">
-                ∂²u/∂t² = c² ∂²u/∂x² − f(u, ∂u/∂x)
-              </div>
-              <p>
-                Here, <em>u</em> denotes string height at position <em>x</em> and time <em>t</em>,
-                <em>c</em> is the wave speed, and <em>f</em> represents nonlinear restoring and
-                damping forces that gradually remove energy from the string. I will solve this
-                equation using the finite-difference time-domain (FDTD) method, discretizing the
-                string onto grid points and advancing the wave in small time steps (Press et al.,
-                2007; Strikwerda, 2004).
-              </p>
-              <p>
-                For UCF, this project connects mathematical physics with practical scientific
-                programming. It will produce open-source code that instructors can use in
-                computational physics courses to help students observe abstract equations in action,
-                alongside clear energy-error benchmarks across grid resolutions as a reproducible
-                template for future undergraduate researchers.
-              </p>
-            </section>
+      <h2 class="doc-heading-black">5. Expected Outcome</h2>
+      <p>
+        This project will produce three deliverables. First, I will publish an open-source code
+        repository containing all simulation code, along with tests that confirm the code reproduces
+        known results and clear instructions so others can run it. Second, I will write a technical
+        report in LaTeX that presents how accurately the simulations conserve energy, how quickly
+        the results improve as the grid is refined, and graphs of the phase shifts caused by
+        collisions. Third, I will create a poster for the UCF Showcase of Undergraduate Research
+        Excellence (SURE), where I will present the work to students and faculty from many fields.
+        I will also share the code and report with my faculty mentor and offer the code to
+        instructors in the Department of Physics for possible use in computational physics courses.
+      </p>
+      <p>
+        For the field of computational physics, the project will give a clear, quantitative picture
+        of how nonlinearity and damping affect energy and phase shifts when solitons collide,
+        building on the foundational computer experiments of Zabusky and Kruskal (1965). By testing
+        several grid sizes, it will also show how much accuracy a simple, widely used numerical
+        method can achieve and where it begins to fail. These results help researchers and students
+        judge how far they can trust similar simulations in other wave systems. Together, these
+        outcomes will make the project useful beyond a single semester.
+      </p>
+      <p>
+        For the UCF community, the project will connect theory taught in physics courses with
+        practical programming. Students in physics, computer science, and engineering will be able
+        to run and modify the code to watch abstract equations turn into moving, visible waves. The
+        project will also demonstrate that a single undergraduate can complete a rigorous
+        computational study in one semester, and the documented workflow can serve as a model for
+        future student researchers and faculty mentors. The poster will also introduce solitons to
+        visitors from other disciplines in plain language.
+      </p>
 
-            <section id="prop-methods">
-              <h2>4. Research Methods</h2>
-              <p>
-                The project spans a 15-week semester structured into four sequential phases:
-              </p>
-              <ul>
-                <li>
-                  <strong>Phase 1 — Formulation and Algorithm Design (Weeks 1–4):</strong> Translate
-                  the governing wave equation into discrete grid formulas, including cases with cubic
-                  nonlinearity (a restoring force proportional to displacement cubed). Perform a von
-                  Neumann stability analysis to establish the Courant-Friedrichs-Lewy (CFL) limit on
-                  time step size relative to grid spacing (Courant et al., 1967), preventing
-                  numerical instabilities from corrupting the solution.
-                </li>
-                <li>
-                  <strong>Phase 2 — Code Implementation (Weeks 5–8):</strong> Build a hybrid
-                  Fortran-Python solver. Fortran will execute high-speed grid updates at each time
-                  step, while Python scripts will generate initial pulses and automate parameter
-                  sweeps. Validate the solver against known exact KdV soliton solutions (Drazin &amp;
-                  Johnson, 1989) before running collision experiments.
-                </li>
-                <li>
-                  <strong>Phase 3 — Simulations and Data Collection (Weeks 9–11):</strong> Run
-                  two-soliton collision simulations across varied amplitudes, speeds, and nonlinear
-                  damping strengths. Record kinetic energy, potential energy, momentum, and wave
-                  profiles over time to quantify energy conservation and dissipation.
-                </li>
-                <li>
-                  <strong>Phase 4 — Visualization and Documentation (Weeks 12–15):</strong> Plot
-                  trajectories, phase shifts, and phase-space behavior in Veusz, write the final
-                  technical report in LaTeX, and design a poster for the UCF Showcase of Undergraduate
-                  Research Excellence (SURE). Weeks 14 and 15 will focus on revisions with faculty
-                  mentor feedback.
-                </li>
-              </ul>
-            </section>
+      <h2 class="doc-heading-black">6. Literature Review</h2>
+      <ul class="reference-list">
+        <li>
+          Ablowitz, M. J., &amp; Clarkson, P. A. (1991). Solitons, nonlinear evolution equations and
+          inverse scattering. Cambridge University Press.
+        </li>
+        <li>
+          Courant, R., Friedrichs, K., &amp; Lewy, H. (1967). On the partial difference equations of
+          mathematical physics. IBM Journal of Research and Development, 11(2), 215–234.
+        </li>
+        <li>
+          Drazin, P. G., &amp; Johnson, R. S. (1989). Solitons: An introduction. Cambridge University
+          Press.
+        </li>
+        <li>
+          Press, W. H., Teukolsky, S. A., Vetterling, W. T., &amp; Flannery, B. P. (2007). Numerical
+          recipes: The art of scientific computing (3rd ed.). Cambridge University Press.
+        </li>
+        <li>
+          Strikwerda, J. C. (2004). Finite difference schemes and partial differential equations (2nd
+          ed.). Society for Industrial and Applied Mathematics.
+        </li>
+        <li>
+          Whitham, G. B. (2011). Linear and nonlinear waves. John Wiley &amp; Sons.
+        </li>
+        <li>
+          Zabusky, N. J., &amp; Kruskal, M. D. (1965). Interaction of “solitons” in a collisionless
+          plasma and the recurrence of initial states. Physical Review Letters, 15(6), 240–243.
+        </li>
+      </ul>
 
-            <section id="prop-outcomes">
-              <h2>5. Expected Outcome</h2>
-              <p>
-                This project will deliver three concrete outputs: (1) a documented open-source code
-                repository with verification tests confirming agreement with analytical benchmarks;
-                (2) a LaTeX technical report detailing energy conservation accuracy, grid-refinement
-                convergence, and collision phase-shift plots; and (3) a research poster presented at
-                the UCF Showcase of Undergraduate Research Excellence (SURE). All materials will be
-                shared with my faculty mentor and offered to physics instructors for course use.
-              </p>
-              <p>
-                Within computational physics, the study will quantify how nonlinearity and damping
-                alter collision energy and phase shifts, extending the classic numerical baseline of
-                Zabusky and Kruskal (1965) while establishing practical accuracy bounds for simple
-                finite-difference solvers. For the UCF community, the workflow and poster will make
-                nonlinear wave dynamics accessible to students across physics, computer science, and
-                engineering.
-              </p>
-            </section>
+      <h2 class="doc-heading-black">7. Preliminary Work and Experience</h2>
+      <p>
+        As a double major in Physics and Computer Science at UCF, I have built a strong foundation
+        in both theoretical modeling and programming. My coursework in Quantum Mechanics,
+        Electrodynamics, and Ordinary Differential Equations has given me a firm grasp of
+        continuous field theories, which describe quantities such as waves that vary smoothly
+        through space and time. These courses taught me to translate physical situations into
+        equations and to interpret solutions critically.
+      </p>
+      <p>
+        I also have hands-on technical experience. I have written computational simulation reports in
+        Fortran and Python, managed codebases with Git, a tool that tracks changes to code, and
+        formatted complex scientific documents with custom LaTeX preambles. In earlier independent
+        projects, I designed automated data-processing pipelines and numerical solvers. This
+        experience gives me the skills to build, test, and improve the simulation framework proposed
+        here within a single semester, and it means I can begin Phase 1 immediately. Together, this
+        background matches the project’s mix of physics theory, numerical methods, and software
+        development.
+      </p>
 
-            <section id="prop-literature">
-              <h2>6. Literature Review</h2>
-              <ul class="reference-list">
-                <li>
-                  Ablowitz, M. J., &amp; Clarkson, P. A. (1991). <em>Solitons, nonlinear evolution
-                  equations and inverse scattering</em>. Cambridge University Press.
-                </li>
-                <li>
-                  Courant, R., Friedrichs, K., &amp; Lewy, H. (1967). On the partial difference
-                  equations of mathematical physics. <em>IBM Journal of Research and
-                  Development</em>, 11(2), 215–234.
-                </li>
-                <li>
-                  Drazin, P. G., &amp; Johnson, R. S. (1989). <em>Solitons: An introduction</em>.
-                  Cambridge University Press.
-                </li>
-                <li>
-                  Press, W. H., Teukolsky, S. A., Vetterling, W. T., &amp; Flannery, B. P. (2007).
-                  <em>Numerical recipes: The art of scientific computing</em> (3rd ed.). Cambridge
-                  University Press.
-                </li>
-                <li>
-                  Strikwerda, J. C. (2004). <em>Finite difference schemes and partial differential
-                  equations</em> (2nd ed.). Society for Industrial and Applied Mathematics.
-                </li>
-                <li>
-                  Whitham, G. B. (2011). <em>Linear and nonlinear waves</em>. John Wiley &amp; Sons.
-                </li>
-                <li>
-                  Zabusky, N. J., &amp; Kruskal, M. D. (1965). Interaction of "solitons" in a
-                  collisionless plasma and the recurrence of initial states. <em>Physical Review
-                  Letters</em>, 15(6), 240–243.
-                </li>
-              </ul>
-            </section>
+      <h2 class="doc-heading-black">8. IRB/IACUC Statement</h2>
+      <p>
+        This project is entirely computational and theoretical. It involves no human subjects, human
+        data, or animal subjects, so IRB and IACUC approval are not required.
+      </p>
 
-            <section id="prop-preliminary">
-              <h2>7. Preliminary Work and Experience</h2>
-              <p>
-                As a double major in Computer Science and Computational Physics at UCF, I have built a
-                strong foundation in both mathematical modeling and software development. Coursework
-                in Quantum Mechanics, Electricity &amp; Magnetism, and Ordinary Differential Equations
-                prepared me to translate physical systems into differential equations and evaluate
-                solutions critically.
-              </p>
-              <p>
-                On the technical side, I have authored computational simulation reports in Fortran and
-                Python, managed software repositories with Git, and formatted technical papers using
-                custom LaTeX preambles. Previous independent projects in numerical solvers and
-                automated data pipelines equip me to start Phase 1 immediately and complete the
-                proposed study within one semester.
-              </p>
-            </section>
-
-            <section id="prop-irb">
-              <h2>8. IRB/IACUC Statement</h2>
-              <p>
-                This project is entirely computational and theoretical. It involves no human
-                subjects, human data, or animal subjects, so IRB and IACUC approval are not required.
-              </p>
-            </section>
-
-            <section id="prop-budget">
-              <h2>9. Budget</h2>
-              <p>
-                The total requested budget is $400.00, well within the $1,500.00 program limit. The
-                funds will cover cloud compute benchmarks, reference texts, and conference poster
-                dissemination.
-              </p>
-              <div class="doc-table-wrap">
-                <table class="doc-table">
-                  <thead>
-                    <tr>
-                      <th>Item Description</th>
-                      <th>Category</th>
-                      <th>Cost</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Cloud compute instances (AWS/GCP GPU/CPU nodes for parallel-execution benchmarks)</td>
-                      <td>Software / Infrastructure</td>
-                      <td>$150.00</td>
-                    </tr>
-                    <tr>
-                      <td>Poster printing and professional graphic design assets for the SURE conference</td>
-                      <td>Dissemination</td>
-                      <td>$150.00</td>
-                    </tr>
-                    <tr>
-                      <td>Academic textbooks and reference monographs (digital/print licenses)</td>
-                      <td>Research Materials</td>
-                      <td>$100.00</td>
-                    </tr>
-                  </tbody>
-                  <tfoot>
-                    <tr>
-                      <td>Total Requested Budget</td>
-                      <td></td>
-                      <td>$400.00</td>
-                    </tr>
-                  </tfoot>
-                </table>
-              </div>
-            </section>
-          </article>
-
-          <!-- ORIGINAL DRAFT VERSION -->
-          <article class="doc-paper" id="proposal-draft" hidden>
-            <div class="doc-header-meta">
-              <span>APPLICANT: MOHAMMAD KHAN</span>
-              <span>ORIGINAL SUBMITTED DRAFT</span>
-            </div>
-
-            <section>
-              <h2>1. Project Title and Faculty Mentor</h2>
-              <p>
-                <strong>Project Title:</strong> Waves in Motion: Computational Modeling of Soliton
-                Interactions and Nonlinear Perturbations in 1D String Systems
-              </p>
-              <p>
-                <strong>Faculty Mentor:</strong> Dr. Costas Efthimiou, Department of Physics,
-                University of Central Florida
-              </p>
-            </section>
-
-            <section>
-              <h2>2. Project Objective or Aim</h2>
-              <p>
-                This project explores how solitary waves, also called solitons, interact under
-                nonlinear damping in one-dimensional string systems. A soliton is defined as a
-                localized traveling wave pulse that maintains its form as it travels. Introductory
-                physics courses teach linear wave equations, but nonlinear wave equations, such as
-                the Korteweg-de Vries (KdV) and the sine-Gordon equations, generate interactions and
-                dispersing dynamics that rarely have analytical solutions. This project intends to
-                (1) develop a Python and Fortran computer simulation to solve the equations using
-                numerical methods on a grid, (2) examine the effects of amplitude, velocity, and
-                nonlinearity on conservation of energy when solitons collide, and (3) report the
-                resulting phase shifts (a minor shift in the position of a pulse due to collision) and
-                energy loss with the use of Veusz, a scientific graphing software, and LaTeX, a
-                document preparation system.
-              </p>
-            </section>
-
-            <section>
-              <h2>3. Project Background and Significance</h2>
-              <p>
-                The idea of waves is one of the most broadly applicable concepts in physics, and the
-                linear wave theory is a solid foundation of physics. A linear wave is a wave where
-                doubling the amplitude will double the impact, and where waves pass each other without
-                leaving any trace of the collision. Many systems in reality do not satisfy these
-                properties. For example, waves in shallow-water channels, light waves in optical
-                fibers, and vibrations in chains of atoms all have nonlinear properties, whereby the
-                strength of the wave depends on its movement (Whitham, 2011). In such systems,
-                nonlinearity can counterbalance dispersion—the spreading out of a wave—and produce a
-                compact pulse known as a soliton capable of traveling long distances without change in
-                shape (Drazin &amp; Johnson, 1989).
-              </p>
-              <p>
-                The importance of solitons was discovered after the numerical experiment of Zabusky
-                and Kruskal (1965), which showed that pulses emerge from collisions unchanged, almost
-                like particles. Since the analytical solutions can be obtained only for specific
-                cases, the following developments include the creation of advanced analytical methods
-                (Ablowitz &amp; Clarkson, 1991). The most realistic cases, in particular with the
-                presence of damping, require computer simulations to this day, as does this project.
-                Thus, this project studies how nonlinearity and damping influence the collision of
-                solitons.
-              </p>
-              <p>
-                The theoretical framework combines classical mechanics, which describes how forces
-                move a vibrating string, with differential equations, which express that motion
-                mathematically, and numerical analysis, the study of reliable computer approximation.
-                The project uses a general nonlinear wave equation:
-              </p>
-              <div class="equation-block">∂²u/∂t² = c² ∂²u/∂x² − f(u, ∂u/∂x)</div>
-              <p>
-                Here, u is the height of the string at position x and time t, c is the wave speed,
-                and f represents nonlinear restoring forces and damping, meaning forces that pull the
-                string back and gradually remove its energy. To solve this equation, I will use the
-                finite-difference time-domain method, which divides the string into small grid points
-                and advances the wave forward in small time steps (Press et al., 2007; Strikwerda,
-                2004).
-              </p>
-              <p>
-                This work matters to UCF because it links mathematical physics with computer
-                programming, two skills central to undergraduate research. It will produce open-source
-                code that instructors can potentially use in computational physics courses to help
-                students see abstract mathematics in action. The study will also set clear benchmarks
-                for how much energy error appears at different grid sizes, giving other
-                undergraduates a reproducible template for their own modeling projects.
-              </p>
-            </section>
-
-            <section>
-              <h2>4. Research Methods</h2>
-              <p>
-                The project takes place over one 15-week semester and has four phases. Each phase
-                builds on the one before it.
-              </p>
-              <p>
-                <strong>Phase 1: Formulation and Algorithm Design (Weeks 1–4).</strong> I will
-                translate the wave equation into grid-based formulas that a computer can solve,
-                including versions with cubic nonlinearity, which means a force that grows with the
-                cube of the string's displacement. I will then run a stability analysis (the von
-                Neumann method) to find how large each time step may be compared with the grid
-                spacing. This limit is known as the Courant-Friedrichs-Lewy (CFL) condition (Courant
-                et al., 1967). Without this step, small numerical errors can grow until the results
-                are meaningless.
-              </p>
-              <p>
-                <strong>Phase 2: Code Implementation (Weeks 5–8).</strong> I will write the simulation
-                in Python and Fortran. Fortran is a language built for fast numerical work, so it will
-                update the grid at each time step, while Python scripts will set up starting
-                conditions, such as a smooth bell-shaped pulse, and run batches of simulations with
-                different settings. Splitting the work this way keeps the code fast and easy to
-                modify. I will check the code against known exact solutions of the KdV equation
-                (Drazin &amp; Johnson, 1989) to confirm it is correct before trusting new results.
-              </p>
-              <p>
-                <strong>Phase 3: Simulations and Data Collection (Weeks 9–11).</strong> I will run
-                simulations in which two pulses collide, varying their height, speed, and nonlinear
-                strength. In each run I will record the kinetic energy (energy of motion), potential
-                energy (energy stored in the stretched string), and momentum before and after the
-                collision, and I will log wave height over time. Comparing these values shows how
-                much energy is conserved or lost.
-              </p>
-              <p>
-                <strong>Phase 4: Visualization and Documentation (Weeks 12–15).</strong> I will turn
-                the raw data into clear graphs with Veusz, including plots that show how a pulse's
-                position and speed change together over time. I will then write the final report in
-                LaTeX and prepare the poster for the SURE showcase. Weeks 14 and 15 will be reserved
-                for revision and for feedback from my faculty mentor.
-              </p>
-            </section>
-
-            <section>
-              <h2>5. Expected Outcome</h2>
-              <p>
-                This project will produce three deliverables. First, I will publish an open-source
-                code repository containing all simulation code, along with tests that confirm the code
-                reproduces known results and clear instructions so others can run it. Second, I will
-                write a technical report in LaTeX that presents how accurately the simulations
-                conserve energy, how quickly the results improve as the grid is refined, and graphs of
-                the phase shifts caused by collisions. Third, I will create a poster for the UCF
-                Showcase of Undergraduate Research Excellence (SURE), where I will present the work to
-                students and faculty from many fields. I will also share the code and report with my
-                faculty mentor and offer the code to instructors in the Department of Physics for
-                possible use in computational physics courses.
-              </p>
-              <p>
-                For the field of computational physics, the project will give a clear, quantitative
-                picture of how nonlinearity and damping affect energy and phase shifts when solitons
-                collide, building on the foundational computer experiments of Zabusky and Kruskal
-                (1965). By testing several grid sizes, it will also show how much accuracy a simple,
-                widely used numerical method can achieve and where it begins to fail. These results
-                help researchers and students judge how far they can trust similar simulations in
-                other wave systems. Together, these outcomes will make the project useful beyond a
-                single semester.
-              </p>
-              <p>
-                For the UCF community, the project will connect theory taught in physics courses with
-                practical programming. Students in physics, computer science, and engineering will be
-                able to run and modify the code to watch abstract equations turn into moving, visible
-                waves. The project will also demonstrate that a single undergraduate can complete a
-                rigorous computational study in one semester, and the documented workflow can serve as
-                a model for future student researchers and faculty mentors. The poster will also
-                introduce solitons to visitors from other disciplines in plain language.
-              </p>
-            </section>
-
-            <section>
-              <h2>6. Literature Review</h2>
-              <ul class="reference-list">
-                <li>Ablowitz, M. J., &amp; Clarkson, P. A. (1991). Solitons, nonlinear evolution equations and inverse scattering. Cambridge University Press.</li>
-                <li>Courant, R., Friedrichs, K., &amp; Lewy, H. (1967). On the partial difference equations of mathematical physics. IBM Journal of Research and Development, 11(2), 215–234.</li>
-                <li>Drazin, P. G., &amp; Johnson, R. S. (1989). Solitons: An introduction. Cambridge University Press.</li>
-                <li>Press, W. H., Teukolsky, S. A., Vetterling, W. T., &amp; Flannery, B. P. (2007). Numerical recipes: The art of scientific computing (3rd ed.). Cambridge University Press.</li>
-                <li>Strikwerda, J. C. (2004). Finite difference schemes and partial differential equations (2nd ed.). Society for Industrial and Applied Mathematics.</li>
-                <li>Whitham, G. B. (2011). Linear and nonlinear waves. John Wiley &amp; Sons.</li>
-                <li>Zabusky, N. J., &amp; Kruskal, M. D. (1965). Interaction of "solitons" in a collisionless plasma and the recurrence of initial states. Physical Review Letters, 15(6), 240–243.</li>
-              </ul>
-            </section>
-
-            <section>
-              <h2>7. Preliminary Work and Experience</h2>
-              <p>
-                As a double major in Physics and Computer Science at UCF, I have built a strong
-                foundation in both theoretical modeling and programming. My coursework in Quantum
-                Mechanics, Electrodynamics, and Ordinary Differential Equations has given me a firm
-                grasp of continuous field theories, which describe quantities such as waves that vary
-                smoothly through space and time. These courses taught me to translate physical
-                situations into equations and to interpret solutions critically.
-              </p>
-              <p>
-                I also have hands-on technical experience. I have written computational simulation
-                reports in Fortran and Python, managed codebases with Git, a tool that tracks changes
-                to code, and formatted complex scientific documents with custom LaTeX preambles. In
-                earlier independent projects, I designed automated data-processing pipelines and
-                numerical solvers. This experience gives me the skills to build, test, and improve
-                the simulation framework proposed here within a single semester, and it means I can
-                begin Phase 1 immediately. Together, this background matches the project's mix of
-                physics theory, numerical methods, and software development.
-              </p>
-            </section>
-
-            <section>
-              <h2>8. IRB/IACUC Statement</h2>
-              <p>
-                This project is entirely computational and theoretical. It involves no human
-                subjects, human data, or animal subjects, so IRB and IACUC approval are not required.
-              </p>
-            </section>
-
-            <section>
-              <h2>9. Budget</h2>
-              <p>
-                The total requested budget is $400.00, well within the $1,500.00 program limit. The
-                funds will cover cloud computing resources for speed benchmarks, reference materials,
-                and conference presentation costs.
-              </p>
-              <div class="doc-table-wrap">
-                <table class="doc-table">
-                  <thead>
-                    <tr>
-                      <th>Item Description</th>
-                      <th>Category</th>
-                      <th>Cost</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    <tr>
-                      <td>Cloud compute instances (AWS/GCP GPU/CPU nodes for parallel-execution benchmarks)</td>
-                      <td>Software / Infrastructure</td>
-                      <td>$150.00</td>
-                    </tr>
-                    <tr>
-                      <td>Poster printing and professional graphic design assets for the SURE conference</td>
-                      <td>Dissemination</td>
-                      <td>$150.00</td>
-                    </tr>
-                    <tr>
-                      <td>Academic textbooks and reference monographs (digital/print licenses)</td>
-                      <td>Research Materials</td>
-                      <td>$100.00</td>
-                    </tr>
-                  </tbody>
-                  <tfoot>
-                    <tr>
-                      <td>Total Requested Budget</td>
-                      <td></td>
-                      <td>$400.00</td>
-                    </tr>
-                  </tfoot>
-                </table>
-              </div>
-            </section>
-          </article>
-        </div>
+      <h2 class="doc-heading-black">9. Budget</h2>
+      <p>
+        The total requested budget is $400.00, well within the $1,500.00 program limit. The funds
+        will cover cloud computing resources for speed benchmarks, reference materials, and
+        conference presentation costs.
+      </p>
+      <div class="doc-table-wrap">
+        <table class="doc-table">
+          <thead>
+            <tr>
+              <th>Item Description</th>
+              <th>Category</th>
+              <th>Cost</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cloud compute instances (AWS/GCP GPU/CPU nodes for parallel-execution benchmarks)</td>
+              <td>Software / Infrastructure</td>
+              <td>$150.00</td>
+            </tr>
+            <tr>
+              <td>Poster printing and professional graphic design assets for the SURE conference</td>
+              <td>Dissemination</td>
+              <td>$150.00</td>
+            </tr>
+            <tr>
+              <td>Academic textbooks and reference monographs (digital/print licenses)</td>
+              <td>Research Materials</td>
+              <td>$100.00</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <td>Total Requested Budget</td>
+              <td></td>
+              <td>$400.00</td>
+            </tr>
+          </tfoot>
+        </table>
       </div>
-    </section>
+    </article>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>© <span id="current-year">2026</span> Mohammad Khan. Hosted on GitHub Pages.</p>
-      <a href="#top" class="back-to-top">Back to top ↑</a>
+      <p>© <span id="current-year">2026</span> Mohammad Khan</p>
+      <a href="#top">Back to top ↑</a>
     </div>
   </footer>
 

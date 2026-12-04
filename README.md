@@ -1,14 +1,13 @@
 # Mohammad Khan — Digital Portfolio (ENC 3241)
 
-Multi-page static editorial portfolio built for GitHub Pages (`https://AlhamAlham.github.io/`).
+Simple, high-contrast multi-page static portfolio built for GitHub Pages (`https://AlhamAlham.github.io/`).
 
-## Pages & Structure
+## Pages
 
-- `index.html` — Home / About Me (UCF education, coursework, engineering projects, skills, and links to each course assignment).
-- `instructions.html` — Assignment 1: *Step-by-Step Guide: Safely Updating and Recovering Your Motherboard BIOS Using a USB Drive* (with introductory context, safety callouts, and annotated hardware/file diagrams).
-- `resume.html` — Assignment 2: Password-protected Resume page encrypted client-side with AES-256-GCM (`js/resume-vault.js`).
-- `proposal.html` — Assignment 3: *Waves in Motion: Computational Modeling of Soliton Interactions and Nonlinear Perturbations in 1D String Systems* (includes both Finalized Version and Submitted Draft tabs).
-- `projects.html` — Filterable showcase of software engineering, applied AI, web, and computational physics projects (`js/projects.js`).
-- `css/styles.css` — Shared high-contrast editorial light styling and print stylesheet.
-- `js/main.js` — Navigation toggle, project filtering/modal, proposal version switcher, and browser Web Crypto decryption.
+- `index.html` — Home / About Me (UCF education, Dean's List 7/8, coursework, projects, skills, and links to each assignment).
+- `instructions.html` — Assignment 1: *Step-by-Step Guide: Safely Updating and Recovering Your Motherboard BIOS Using a USB Drive* (verbatim document).
+- `resume.html` — Assignment 2: Password-protected Resume (AES-256-GCM encrypted in `js/resume-vault.js`).
+- `proposal.html` — Assignment 3: *Waves in Motion: Computational Modeling of Soliton Interactions and Nonlinear Perturbations in 1D String Systems* (verbatim document).
+- `css/styles.css` — Clean high-contrast page and document sheet styling.
+- `js/main.js` — Mobile navigation and Web Crypto resume decryption.
 - `.nojekyll` — Disables Jekyll processing on GitHub Pages.
