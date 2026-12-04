@@ -896,7 +896,539 @@ button {
   box-shadow: var(--shadow-modal);
 }
 
+/* ==========================================================================
+   Multi-Page Portfolio, Assignment Documents & Password Gate
+   ========================================================================== */
+
+.page-hero {
+  padding-block: 4rem 3rem;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.breadcrumb a:hover {
+  color: var(--accent);
+}
+
+.page-title {
+  margin: 0 0 1rem;
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 4vw, 3.1rem);
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+}
+
+.assignment-intro-box {
+  max-width: 72ch;
+  padding: 1.35rem 1.5rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-left: 3px solid var(--accent);
+  border-radius: var(--radius-sm);
+  color: var(--ink-secondary);
+  font-size: 1rem;
+}
+
+.assignment-intro-box p {
+  margin: 0;
+}
+
+.assignment-intro-box strong {
+  color: var(--ink-primary);
+}
+
+/* Portfolio Assignment Directory Cards on Home */
+.assignments-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.assignment-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-card);
+  transition: border-color var(--transition), transform var(--transition);
+}
+
+.assignment-card:hover {
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.assignment-card h3 {
+  margin: 0.75rem 0 0.65rem;
+  font-family: var(--font-serif);
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.assignment-card p {
+  margin: 0 0 1.5rem;
+  font-size: 0.94rem;
+  color: var(--ink-secondary);
+}
+
+.card-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+/* Coursework Grid */
+.coursework-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+}
+
+.course-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+}
+
+.course-card h3 {
+  margin: 0.5rem 0 0.85rem;
+  font-family: var(--font-serif);
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+
+.course-card ul {
+  margin: 0;
+  padding-left: 1.15rem;
+  color: var(--ink-secondary);
+  font-size: 0.92rem;
+}
+
+.course-card li + li {
+  margin-top: 0.35rem;
+}
+
+/* Long-form Technical Document Container */
+.doc-layout {
+  display: grid;
+  grid-template-columns: 230px minmax(0, 1fr);
+  gap: 3rem;
+  align-items: start;
+}
+
+.doc-toc {
+  position: sticky;
+  top: 5.5rem;
+  padding: 1.25rem;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+}
+
+.doc-toc-title {
+  margin: 0 0 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.doc-toc ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.doc-toc li + li {
+  margin-top: 0.45rem;
+}
+
+.doc-toc a {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--ink-secondary);
+  transition: color var(--transition);
+}
+
+.doc-toc a:hover {
+  color: var(--accent);
+}
+
+.doc-paper {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: clamp(1.5rem, 4vw, 3rem);
+  box-shadow: var(--shadow-card);
+}
+
+.doc-paper h2 {
+  margin: 2.25rem 0 0.85rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-hairline);
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.doc-paper h2:first-child {
+  margin-top: 0;
+  padding-top: 0;
+  border-top: none;
+}
+
+.doc-paper h3 {
+  margin: 1.6rem 0 0.65rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.doc-paper p {
+  margin: 0 0 1.1rem;
+  color: var(--ink-secondary);
+  max-width: 70ch;
+}
+
+.doc-paper ul,
+.doc-paper ol {
+  margin: 0 0 1.25rem;
+  padding-left: 1.4rem;
+  color: var(--ink-secondary);
+  max-width: 70ch;
+}
+
+.doc-paper li + li {
+  margin-top: 0.5rem;
+}
+
+.doc-paper strong {
+  color: var(--ink-primary);
+}
+
+.doc-header-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+/* Safety & Warning Callout Boxes (Instructions Assignment) */
+.callout-danger {
+  margin: 1.5rem 0;
+  padding: 1.15rem 1.35rem;
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-left: 4px solid #b91c1c;
+  border-radius: var(--radius-sm);
+}
+
+.callout-danger-title {
+  display: block;
+  margin-bottom: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #991b1b;
+}
+
+.callout-danger p {
+  margin: 0;
+  color: #7f1d1d;
+  font-size: 0.95rem;
+}
+
+/* Annotated Figure Blocks */
+.doc-figure {
+  margin: 1.75rem 0;
+  padding: 1.25rem;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+}
+
+.doc-figure figcaption {
+  margin-top: 0.85rem;
+  font-size: 0.875rem;
+  color: var(--ink-secondary);
+}
+
+/* Math Equation & Budget Table (Proposal Assignment) */
+.equation-block {
+  margin: 1.5rem 0;
+  padding: 1rem 1.25rem;
+  background-color: var(--bg-canvas);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  color: var(--ink-primary);
+  text-align: center;
+  overflow-x: auto;
+}
+
+.doc-table-wrap {
+  overflow-x: auto;
+  margin: 1.25rem 0;
+}
+
+.doc-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+
+.doc-table th,
+.doc-table td {
+  padding: 0.8rem 0.95rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.doc-table th {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--ink-muted);
+  background-color: var(--bg-canvas);
+}
+
+.doc-table tfoot td {
+  font-weight: 600;
+  color: var(--ink-primary);
+  border-top: 2px solid var(--border-strong);
+  border-bottom: none;
+}
+
+.reference-list {
+  list-style: none !important;
+  padding-left: 0 !important;
+}
+
+.reference-list li {
+  padding-left: 2rem;
+  text-indent: -2rem;
+  font-size: 0.93rem;
+}
+
+/* Version Toggle Tabs (Proposal Finalized vs Draft) */
+.doc-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.tab-group {
+  display: inline-flex;
+  padding: 0.25rem;
+  background-color: var(--bg-tinted);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-sm);
+  gap: 0.25rem;
+}
+
+.tab-btn {
+  padding: 0.45rem 0.95rem;
+  border: none;
+  border-radius: 4px;
+  background: transparent;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--ink-secondary);
+  transition: all var(--transition);
+}
+
+.tab-btn.is-active {
+  background-color: var(--bg-surface);
+  color: var(--ink-primary);
+  box-shadow: 0 1px 2px rgba(24, 24, 27, 0.08);
+}
+
+/* Password Gate & Resume Vault */
+.vault-card {
+  max-width: 520px;
+  margin-inline: auto;
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: 2.25rem;
+  box-shadow: var(--shadow-card);
+}
+
+.vault-card h2 {
+  margin: 0.5rem 0 0.65rem;
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 500;
+}
+
+.vault-card p {
+  margin: 0 0 1.5rem;
+  color: var(--ink-secondary);
+  font-size: 0.95rem;
+}
+
+.vault-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.vault-input {
+  width: 100%;
+  padding: 0.75rem 0.95rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  background-color: var(--bg-canvas);
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--ink-primary);
+}
+
+.vault-error {
+  margin: 0;
+  font-size: 0.875rem;
+  color: #b91c1c;
+}
+
+/* Formatted Resume Sheet */
+.resume-sheet {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-hairline);
+  border-radius: var(--radius-md);
+  padding: clamp(1.75rem, 4vw, 3.25rem);
+  box-shadow: var(--shadow-card);
+  max-width: 860px;
+  margin-inline: auto;
+}
+
+.resume-header {
+  text-align: center;
+  padding-bottom: 1.25rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1.5px solid var(--ink-primary);
+}
+
+.resume-header h2 {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  font-weight: 500;
+}
+
+.resume-contact-line {
+  margin: 0;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--ink-secondary);
+}
+
+.resume-section {
+  margin-bottom: 1.65rem;
+}
+
+.resume-section:last-child {
+  margin-bottom: 0;
+}
+
+.resume-section-title {
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border-hairline);
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.resume-row-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem;
+  align-items: baseline;
+}
+
+.resume-row-head h4 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.resume-row-meta {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+}
+
+.resume-sub {
+  margin: 0.2rem 0 0.5rem;
+  font-size: 0.93rem;
+  color: var(--ink-secondary);
+  font-style: italic;
+}
+
+.resume-bullets {
+  margin: 0.45rem 0 1rem;
+  padding-left: 1.25rem;
+  color: var(--ink-secondary);
+  font-size: 0.94rem;
+}
+
+.resume-bullets li + li {
+  margin-top: 0.3rem;
+}
+
 /* Responsive Breakpoints */
+@media (max-width: 960px) {
+  .assignments-grid,
+  .coursework-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .doc-layout {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .doc-toc {
+    position: static;
+  }
+}
+
 @media (max-width: 900px) {
   .hero-grid,
   .contact-inner {
@@ -949,6 +1481,10 @@ button {
 
 @media print {
   .site-header,
+  .site-footer,
+  .page-hero,
+  .doc-toc,
+  .doc-toolbar,
   .filter-bar,
   .hero-cta,
   .details-btn,
@@ -964,6 +1500,14 @@ button {
   }
 
   .section {
-    padding-block: 1.5rem;
+    padding-block: 0.75rem;
+    border: none;
+  }
+
+  .doc-paper,
+  .resume-sheet {
+    box-shadow: none;
+    border: none;
+    padding: 0;
   }
 }

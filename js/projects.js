@@ -1,86 +1,83 @@
-/**
- * CUSTOMIZE: Add, edit, or reorder your projects below.
- * Categories supported by the filter bar: "systems" | "fullstack" | "tooling"
- */
 window.PORTFOLIO_PROJECTS = [
   {
-    id: "pulse-log-indexer",
-    title: "Pulse — Edge Telemetry & Log Indexer",
+    id: "quantum-workflow-orchestrator",
+    title: "Quantum Workflow Orchestrator",
     category: "systems",
     categoryLabel: "Systems & Backend",
-    year: "2026",
+    year: "February 2025",
     summary:
-      "Lightweight log ingestion pipeline and inverted-index search engine written in Go, designed for low-memory edge nodes.",
-    metric: "Processes 45,000 log lines/sec on a single 512MB container with sub-40ms query latency.",
-    stack: ["Go", "BoltDB", "gRPC", "Docker"],
-    repoUrl: "https://github.com/yourusername/pulse-log-indexer",
+      "Cloud-native orchestration platform for defining, scheduling, and executing reproducible multi-stage quantum computing workflows across distributed infrastructure.",
+    metric: "Supports parallel containerized job execution with Kubernetes horizontal scaling and full experiment tracking.",
+    stack: ["Python", "Django REST", "Qiskit", "Docker", "Kubernetes"],
+    repoUrl: "https://github.com/AlhamAlham",
     liveUrl: "",
     problem:
-      "Traditional observability stacks are too heavy for small single-node deployments and student lab VMs.",
+      "Multi-stage quantum experiments—spanning circuit generation, transpilation, execution, and post-processing—are difficult to reproduce reliably when scripts and backends are run manually.",
     architecture: [
-      "Implemented a segmented write-ahead log (WAL) with background compaction to bound disk usage.",
-      "Built a custom inverted token index over structured JSON log fields with roaring-style posting lists.",
-      "Exposed a streaming gRPC tail endpoint and a minimal HTTP query API."
+      "Implemented RESTful APIs with Django REST Framework to define, submit, and monitor multi-stage workflow pipelines.",
+      "Integrated Qiskit simulators and backend abstractions so workloads remain portable across simulated and hardware targets.",
+      "Containerized individual workflow stages with Docker and orchestrated parallel execution on Kubernetes for fault tolerance.",
+      "Added structured workflow tracking and logging to benchmark runtime performance and ensure experiment reproducibility."
     ]
   },
   {
-    id: "campus-study-commons",
-    title: "StudyCommons — Collaborative Course Hub",
+    id: "ai-security-camera",
+    title: "AI-Powered Security Camera",
+    category: "systems",
+    categoryLabel: "Applied AI & Vision",
+    year: "Aug 2024 – Jan 2025",
+    summary:
+      "Collaborative project with Lenovo developing an intelligent retail security camera system featuring customer pathway heat-mapping and loss-prevention analysis.",
+    metric: "Generates spatial movement heat-maps from video streams and establishes a detection framework for store theft.",
+    stack: ["Python", "TensorFlow", "KaiduAI"],
+    repoUrl: "https://github.com/AlhamAlham",
+    liveUrl: "",
+    problem:
+      "Traditional retail surveillance requires manual review and provides little spatial insight into store traffic patterns or anomalous behavior.",
+    architecture: [
+      "Collaborated with Lenovo engineers to design an intelligent camera workflow tailored for retail environments.",
+      "Implemented Python computer-vision pipelines to aggregate trajectories into common customer pathway heat-maps.",
+      "Developed a TensorFlow and KaiduAI-based analytical framework to flag potential in-store theft behaviors."
+    ]
+  },
+  {
+    id: "3d-portfolio",
+    title: "Interactive 3D Portfolio Application",
     category: "fullstack",
-    categoryLabel: "Full-Stack",
-    year: "2026",
+    categoryLabel: "Full-Stack & Web",
+    year: "June 2024",
     summary:
-      "Full-stack web app for university study groups to share annotated notes, schedule review sessions, and track syllabus milestones.",
-    metric: "Adopted by 180+ students across 4 computer science courses during spring pilot.",
-    stack: ["TypeScript", "Next.js", "PostgreSQL", "Prisma"],
-    repoUrl: "https://github.com/yourusername/study-commons",
-    liveUrl: "https://yourusername.github.io/study-commons",
-    problem:
-      "Course resources and review schedules were scattered across group chats, PDFs, and shared drives.",
-    architecture: [
-      "Designed normalized PostgreSQL schemas with row-level permission checks for course workspaces.",
-      "Added optimistic UI updates and keyboard-first navigation for fast note tagging.",
-      "Automated end-to-end smoke checks in GitHub Actions on every pull request."
-    ]
-  },
-  {
-    id: "diffcheck-cli",
-    title: "DiffCheck — API Schema Regression CLI",
-    category: "tooling",
-    categoryLabel: "Developer Tools",
-    year: "2025",
-    summary:
-      "Command-line linter that compares OpenAPI specifications across git commits and flags breaking contract changes in CI.",
-    metric: "Catches 14 breaking change patterns including narrowed enums, removed fields, and type shifts.",
-    stack: ["Python", "Click", "OpenAPI 3.1", "Pytest"],
-    repoUrl: "https://github.com/yourusername/diffcheck-cli",
+      "Full-stack interactive web application combining real-time 3D rendering, animated UI transitions, and serverless contact workflows.",
+    metric: "Delivers real-time form submissions with automated email alerts and interactive 3D scenes in the browser.",
+    stack: ["Three.js", "React", "Tailwind CSS", "Framer Motion", "EmailJS"],
+    repoUrl: "https://github.com/AlhamAlham",
     liveUrl: "",
     problem:
-      "Silent backend response changes frequently broke frontend clients before integration tests ran.",
+      "Static portfolios rarely demonstrate real-time graphics programming and interactive frontend engineering in a single cohesive experience.",
     architecture: [
-      "Normalized OpenAPI YAML/JSON trees into deterministic ASTs before structural diffing.",
-      "Supported dual output modes: colorized terminal reports for humans and SARIF/JSON for GitHub PR annotations.",
-      "Packaged as a zero-config GitHub Action and pipx-installable CLI."
+      "Built modular React views styled with Tailwind CSS and animated via Framer Motion.",
+      "Rendered interactive 3D objects directly in the browser using Three.js.",
+      "Integrated EmailJS for real-time contact form handling and email notifications without maintaining a separate mail server."
     ]
   },
   {
-    id: "kv-raft-sim",
-    title: "RaftLab — Consensus Visualizer & KV Store",
-    category: "systems",
-    categoryLabel: "Systems & Backend",
-    year: "2025",
+    id: "soliton-wave-simulation",
+    title: "Waves in Motion: 1D Soliton & Nonlinear Simulation",
+    category: "tooling",
+    categoryLabel: "Computational Physics",
+    year: "2026 (Proposed)",
     summary:
-      "Educational implementation of the Raft consensus protocol paired with an interactive browser timeline to inspect leader elections and network partitions.",
-    metric: "Simulates 5-node clusters with deterministic fault injection and packet drop replay.",
-    stack: ["Go", "WebSockets", "Vanilla JS", "HTML5 Canvas"],
-    repoUrl: "https://github.com/yourusername/raft-lab",
-    liveUrl: "https://yourusername.github.io/raft-lab",
+      "Hybrid Python and Fortran finite-difference time-domain solver studying soliton collisions, energy conservation, and phase shifts under nonlinear damping.",
+    metric: "Accompanied by an undergraduate research proposal mentored by Dr. Costas Efthimiou at UCF.",
+    stack: ["Fortran", "Python", "FDTD", "Veusz", "LaTeX"],
+    repoUrl: "proposal.html",
+    liveUrl: "proposal.html",
     problem:
-      "Distributed consensus edge cases like split votes and stale leaders are hard to reason about from logs alone.",
+      "Realistic nonlinear wave equations with damping—unlike idealized textbook linear wave equations—lack closed-form analytical solutions and require stable numerical simulation.",
     architecture: [
-      "Separated deterministic state-machine transitions from network transport for reproducible unit tests.",
-      "Streamed state snapshots over WebSockets to render term changes and commit indices in real time.",
-      "Added preset partition scenarios for teaching distributed systems labs."
+      "Applies von Neumann stability analysis and the Courant-Friedrichs-Lewy (CFL) condition to bound numerical error.",
+      "Pairs high-speed Fortran grid time-stepping kernels with Python batch-runner and initialization scripts.",
+      "Validates numerical solvers against exact Korteweg-de Vries (KdV) soliton solutions before analyzing damped collisions."
     ]
   }
 ];

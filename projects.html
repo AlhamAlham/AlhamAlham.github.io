@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects — Mohammad Khan</title>
+  <meta name="description" content="Software engineering, AI vision, and computational physics projects by Mohammad Khan." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Mohammad Khan Home">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <span class="brand-name">Mohammad Khan</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">About</a>
+        <a href="instructions.html">Instructions</a>
+        <a href="resume.html">Resume</a>
+        <a href="proposal.html">Proposal</a>
+        <a class="is-active" href="projects.html">Projects</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          UCF · CS &amp; Physics
+        </span>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="index.html">About</a>
+        <a href="instructions.html">Instructions</a>
+        <a href="resume.html">Resume</a>
+        <a href="proposal.html">Proposal</a>
+        <a href="projects.html">Projects</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Projects</span>
+        </nav>
+        <h1 class="page-title">Software &amp; Research Projects</h1>
+        <div class="assignment-intro-box">
+          <p>
+            Outside of technical writing coursework, I build distributed cloud services, computer
+            vision tools, interactive web experiences, and numerical physics simulations. Select any
+            project below to inspect its technical problem, architecture, and stack.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+          <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">
+            All Projects
+          </button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="systems">
+            Systems &amp; AI
+          </button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="fullstack">
+            Full-Stack
+          </button>
+          <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="tooling">
+            Computational Physics
+          </button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid" aria-live="polite"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Mohammad Khan. Hosted on GitHub Pages.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Case Study Modal -->
+  <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <span class="mono-label" id="modal-category"></span>
+          <h3 class="modal-title" id="modal-title"></h3>
+        </div>
+        <button class="modal-close" type="button" id="modal-close-btn" aria-label="Close project details">
+          ✕
+        </button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/projects.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,37 +1,14 @@
-# Digital Portfolio — GitHub Pages
+# Mohammad Khan — Digital Portfolio (ENC 3241)
 
-A clean, editorial light software engineering portfolio built with static HTML, CSS, and vanilla JavaScript—ready to host on GitHub's free `github.io` domain with zero build steps.
+Multi-page static editorial portfolio built for GitHub Pages (`https://AlhamAlham.github.io/`).
 
-## What's Included
+## Pages & Structure
 
-- `index.html` — Editorial layout with Hero, Dossier card, Featured Projects, Technical Index, Experience & Education, Engineering Notes, and Contact sections.
-- `css/styles.css` — Light editorial design tokens, responsive layout, print styles, and modal styling.
-- `js/projects.js` — Centralized project data array (edit this file to add/update projects).
-- `js/main.js` — Category filtering, accessible project case-study modal, mobile navigation, and copy-email toast.
-- `assets/favicon.svg` — Minimalist SVG monogram favicon.
-- `.nojekyll` — Disables Jekyll processing on GitHub Pages so static files deploy as-is.
-
-## Quick Customization
-
-1. **`index.html`**: Search for `<!-- CUSTOMIZE:` comments to update your name, bio, location, education, experience timeline, GitHub/LinkedIn links, and email address.
-2. **`js/projects.js`**: Update `window.PORTFOLIO_PROJECTS` with your real projects, GitHub repo URLs, and live demo URLs.
-
-## Hosting on GitHub's Free Domain (`github.io`)
-
-### Option A: Personal Site (`https://<username>.github.io`)
-1. On GitHub, create a **public** repository named **`<username>.github.io`** (must match your exact GitHub username; leave "Add a README" unchecked).
-2. Push this folder to the `main` branch:
-   ```bash
-   git init -b main
-   git add .
-   git commit -m "Initial portfolio"
-   git remote add origin https://github.com/<username>/<username>.github.io.git
-   git push -u origin main
-   ```
-3. In the repository's **Settings → Pages**, verify **Source** is set to **Deploy from a branch** (`main` / `/ (root)`). Your site will be live within 1–2 minutes at `https://<username>.github.io/`.
-
-### Option B: Project Site (`https://<username>.github.io/<repo-name>`)
-1. Create any public repository (e.g., `portfolio`).
-2. Push this folder to `main`.
-3. Go to **Settings → Pages**, choose **Deploy from a branch** → **`main`** → **`/ (root)`** → **Save**.
-4. Your site will be live at `https://<username>.github.io/<repo-name>/`.
+- `index.html` — Home / About Me (UCF education, coursework, engineering projects, skills, and links to each course assignment).
+- `instructions.html` — Assignment 1: *Step-by-Step Guide: Safely Updating and Recovering Your Motherboard BIOS Using a USB Drive* (with introductory context, safety callouts, and annotated hardware/file diagrams).
+- `resume.html` — Assignment 2: Password-protected Resume page encrypted client-side with AES-256-GCM (`js/resume-vault.js`).
+- `proposal.html` — Assignment 3: *Waves in Motion: Computational Modeling of Soliton Interactions and Nonlinear Perturbations in 1D String Systems* (includes both Finalized Version and Submitted Draft tabs).
+- `projects.html` — Filterable showcase of software engineering, applied AI, web, and computational physics projects (`js/projects.js`).
+- `css/styles.css` — Shared high-contrast editorial light styling and print stylesheet.
+- `js/main.js` — Navigation toggle, project filtering/modal, proposal version switcher, and browser Web Crypto decryption.
+- `.nojekyll` — Disables Jekyll processing on GitHub Pages.

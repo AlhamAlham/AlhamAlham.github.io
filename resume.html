@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume — Mohammad Khan</title>
+  <meta name="description" content="Password-protected resume page for Mohammad Khan." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Mohammad Khan Home">
+        <span class="brand-mark" aria-hidden="true">MK</span>
+        <span class="brand-name">Mohammad Khan</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="index.html">About</a>
+        <a href="instructions.html">Instructions</a>
+        <a class="is-active" href="resume.html">Resume</a>
+        <a href="proposal.html">Proposal</a>
+        <a href="projects.html">Projects</a>
+      </nav>
+
+      <div class="header-actions">
+        <span class="status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          UCF · CS &amp; Physics
+        </span>
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="index.html">About</a>
+        <a href="instructions.html">Instructions</a>
+        <a href="resume.html">Resume</a>
+        <a href="proposal.html">Proposal</a>
+        <a href="projects.html">Projects</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <span aria-hidden="true">/</span>
+          <span>Resume</span>
+        </nav>
+        <h1 class="page-title">Professional Resume</h1>
+        <div class="assignment-intro-box">
+          <p>
+            <strong>Protected Document:</strong> To keep personal contact details private on the
+            public web, this resume is encrypted client-side with AES-256-GCM. Enter the access
+            password provided with the assignment submission to unlock and view or print the
+            document.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <!-- Password Gate -->
+        <div class="vault-card" id="resume-lock-card">
+          <span class="mono-label">ENCRYPTED PAGE · ACCESS REQUIRED</span>
+          <h2>Enter Password to View Resume</h2>
+          <p>
+            Please enter the course password to decrypt Mohammad Khan's resume in your browser.
+          </p>
+          <form class="vault-form" id="resume-unlock-form">
+            <label for="resume-password" class="mono-label">Password</label>
+            <input
+              class="vault-input"
+              id="resume-password"
+              type="password"
+              autocomplete="current-password"
+              placeholder="Enter password..."
+              required
+            />
+            <p class="vault-error" id="resume-error" role="alert" hidden></p>
+            <button class="btn btn-primary" type="submit" id="resume-submit-btn">
+              Unlock Resume →
+            </button>
+          </form>
+        </div>
+
+        <!-- Decrypted Resume Output -->
+        <div id="resume-unlocked-container" hidden></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="current-year">2026</span> Mohammad Khan. Hosted on GitHub Pages.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/resume-vault.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
