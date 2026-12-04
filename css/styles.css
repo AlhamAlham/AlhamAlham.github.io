@@ -567,6 +567,30 @@ main {
   margin-top: 0.25rem;
 }
 
+.cover-letter-sheet {
+  margin-top: 2rem;
+}
+
+.letter-meta {
+  margin: 1.5rem 0 1.25rem;
+}
+
+.letter-meta p {
+  margin: 0;
+}
+
+.letter-address {
+  margin: 1.25rem 0;
+}
+
+.letter-address p {
+  margin: 0;
+}
+
+.letter-body p {
+  margin: 0 0 1rem;
+}
+
 /* Footer */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -622,5 +646,10 @@ main {
     border: none;
     box-shadow: none;
     padding: 0;
+  }
+
+  .cover-letter-sheet {
+    margin-top: 0;
+    page-break-before: always;
   }
 }
